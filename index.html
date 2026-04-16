@@ -1,0 +1,2795 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jameel Memorial Hospital | 24/7 Care</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        html { scroll-behavior: smooth; }
+        .nav-link:hover { color: #2563eb; border-bottom: 2px solid #2563eb; }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(219, 234, 254, 0.8) 100%);
+        }
+        
+        .video-container {
+            box-shadow: 0 20px 50px rgba(37, 99, 235, 0.2);
+            border: 8px solid white;
+        }
+
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.7);
+            backdrop-filter: blur(6px);
+        }
+        /* ... mela ulla modal styles ... */
+        .modal-content {
+            background-color: white;
+            margin: 5% auto;
+            padding: 0;
+            width: 90%;
+            max-width: 550px;
+            border-radius: 30px;
+            overflow: hidden;
+            animation: slideIn 0.3s ease-out;
+            position: relative;
+        }
+
+        /* --- INGAE IRUNDHU PASTE SEIYUNGAL --- */
+        
+        /* Reviews Section Click seidhaal medhuvaaga scroll aaga */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Review cards-ai mela thookki kaatta (Hover effect) */
+        .review-card {
+            transition: all 0.3s ease;
+        }
+        
+        .review-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Google Map agalamaga theriya (Rectangle shape) */
+        .map-frame {
+            width: 100%;
+            height: 450px;
+            border-radius: 2rem;
+            border: 4px solid white;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        @keyframes slideIn {
+            from { transform: translateY(-30px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900 font-sans">
+
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+    <div class="container mx-auto px-4 py-4 flex flex-col md:flex-row items-center justify-between gap-4">
+        
+        <div class="flex flex-col md:flex-row items-center text-center md:text-left">
+            <img src="assets/images/logo.jpeg" alt="Jameel Hospital Logo" class="h-14 w-auto mb-2 md:mb-0 md:mr-4 object-contain">
+            <div class="leading-tight">
+                <span class="text-xl md:text-2xl font-bold text-blue-800 block">JAMEEL MEMORIAL</span>
+                <span class="text-[10px] md:text-xs text-blue-600 font-semibold tracking-widest uppercase">Hospital & Diagnostic</span>
+            </div>
+        </div>
+
+        <div class="flex flex-wrap justify-center gap-4 md:gap-6 font-semibold text-sm md:text-base">
+            <a href="#home" class="nav-link text-blue-900">Home</a>
+            <a href="#about" class="nav-link text-blue-900">About</a>
+            <a href="#services" class="nav-link text-blue-900">Services</a>
+            <a href="#reviews" class="nav-link text-blue-900">Reviews</a>
+            <a href="#booking" class="nav-link">Contact</a>
+        </div>
+
+        <div class="w-full md:w-auto">
+            <a href="#booking" class="block md:inline-block bg-red-600 text-white text-center px-8 py-3 rounded-full font-bold text-sm shadow-lg hover:bg-red-700 transition-all uppercase tracking-wider">
+                Book Your Channeling
+            </a>
+        </div>
+    </div>
+</nav>
+<section id="home" class="relative min-h-[90vh] flex items-center overflow-hidden">
+    
+    <div class="absolute inset-0 z-0">
+        <img src="assets/images/hospital-hero.jpeg" alt="Hospital Front View" class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-gradient-to-r from-white/95 via-white/80 to-transparent"></div>
+    </div>
+
+    <div class="container mx-auto px-6 relative z-10 py-12">
+        <div class="flex flex-col lg:flex-row items-center gap-12">
+            
+            <div class="w-full lg:w-1/2 space-y-8 animate-fade-in-up">
+                
+                <div class="inline-flex items-center px-4 py-2 bg-blue-100 text-blue-700 rounded-full text-sm font-bold tracking-wide shadow-sm">
+                    <span class="relative flex h-3 w-3 mr-3">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-3 w-3 bg-blue-600"></span>
+                    </span>
+                     Welcome to Dr. Jameel Memorial Hospital   (Trusted Healthcare in Kalmunai)
+                </div>
+
+                <h1 class="text-5xl md:text-7xl font-black text-blue-900 leading-[1.1] tracking-tight">
+                    Providing <span class="text-blue-600 typing-effect">Exceptional</span> <br>
+                    <span class="relative">
+                        Care
+                        <svg class="absolute -bottom-2 left-0 w-full" viewBox="0 0 100 10" preserveAspectRatio="none">
+                            <path d="M0 5 Q 25 0 50 5 T 100 5" stroke="#2563eb" stroke-width="2" fill="transparent"/>
+                        </svg>
+                    </span> 
+                    for Your Family
+                </h1>
+
+                <div class="h-8 md:h-10 flex items-center">
+                    <p class="text-blue-800 font-bold text-sm md:text-lg typing-loop-text">
+                        Eastern Province's One & Only ISO 9001-Certified Dedicated Laboratory
+                    </p>
+                </div>
+                
+                <p class="text-lg md:text-xl text-gray-700 font-medium leading-relaxed max-w-xl border-l-4 border-blue-600 pl-6">
+                    Powered by Specialists, Advanced Technology, & An AI-Integrated Reporting System!
+                </p>
+                
+                <div class="flex flex-wrap gap-5 pt-4">
+                    <a href="#booking" class="bg-blue-600 hover:bg-blue-700 text-white px-10 py-4 rounded-2xl font-bold text-lg transition-all shadow-xl hover:-translate-y-1">
+                        Book Appointment
+                    </a>
+                    <a href="https://94779440211" class="group bg-white border-2 border-slate-200 text-slate-700 hover:border-green-500 hover:text-green-600 px-8 py-4 rounded-2xl font-bold text-lg transition-all flex items-center shadow-sm">
+                        <i class="fab fa-whatsapp mr-3 text-2xl text-green-500 group-hover:scale-110 transition"></i> 
+                        Chat Now
+                    </a>
+                    <a href="#other-doctors" class="bg-red-500 hover:bg-red-600 text-white font-bold py-4 px-8 rounded-2xl transition shadow-lg">
+        Specialist ↗
+    </a>
+
+    <a href="#services" class="bg-blue-900 hover:bg-black text-white font-bold py-4 px-8 rounded-2xl transition shadow-lg flex items-center gap-2">
+    Our Services ↗
+</a>
+                </div>
+            </div>
+<div class="w-full lg:w-[40%] absolute right-0 top-0 h-full overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-r from-white via-white/30 to-transparent z-10 hidden lg:block"></div>
+    
+    <video autoplay loop muted playsinline class="w-full h-full object-cover shadow-2xl">
+        <source src="assets/videos/hospital-intro.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+</div>
+
+<div class="relative z-20 container mx-auto px-6 py-20 lg:flex items-center">
+    <div class="lg:w-1/2">
+        </div>
+</div>
+     <div class="absolute bottom-6 right-6 w-20 h-20 bg-white p-2 rounded-2xl shadow-2xl animate-bounce-slow hidden md:block">
+                         <img src="assets/images/logo.jpeg" class="w-full h-full object-contain" alt="Logo">
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<style>
+    /* Content Fade In */
+    @keyframes fadeInUp {
+        from { opacity: 0; transform: translateY(30px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-in-up {
+        opacity: 0;
+        animation: fadeInUp 0.8s ease-out forwards;
+    }
+
+    /* Heading "Exceptional" Typing */
+    @keyframes typing-once {
+        from { width: 0; }
+        to { width: 100%; }
+    }
+    .typing-effect {
+        display: inline-block;
+        overflow: hidden;
+        white-space: nowrap;
+        width: 0;
+        animation: typing-once 1.2s steps(15, end) forwards;
+        animation-delay: 0.5s;
+        vertical-align: bottom;
+    }
+
+    /* ISO Text Typing Loop (Modified Delay to start after heading) */
+    @keyframes typing-loop {
+        0%, 5% { width: 0; }
+        45%, 75% { width: 100%; }
+        90%, 100% { width: 0; }
+    }
+    @keyframes blink { 50% { border-color: transparent; } }
+
+    .typing-loop-text {
+        display: inline-block;
+        overflow: hidden;
+        white-space: nowrap;
+        border-right: 3px solid #1e40af;
+        width: 0;
+        animation: 
+            typing-loop 6s steps(50, end) infinite, 
+            blink 0.75s step-end infinite;
+        animation-delay: 1.8s; /* Heading டைப் ஆகி முடிந்த பின் இது தொடங்கும் */
+    }
+
+    /* Floating Logo */
+    @keyframes bounce-slow {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-15px); }
+    }
+    .animate-bounce-slow {
+        animation: bounce-slow 3s infinite ease-in-out;
+    }
+</style>
+    <section id="about" class="py-20 bg-white overflow-hidden">
+    <div class="container mx-auto px-6">
+        
+        <div class="text-center mb-16">
+            <div class="inline-block px-4 py-1 bg-blue-100 text-blue-700 rounded-lg text-sm font-bold uppercase tracking-wider mb-4">
+                Our Legacy & Future
+            </div>
+            <h2 class="text-4xl md:text-5xl font-black text-blue-900 leading-tight">
+                About <span class="text-blue-600">Jameel Memorial</span>
+            </h2>
+        </div>
+        
+        <div class="space-y-12 mb-20">
+            
+            <div class="flex flex-col lg:flex-row items-center gap-10 lg:gap-16">
+                <div class="w-full lg:w-5/12">
+                    <div class="relative group rounded-3xl overflow-hidden shadow-xl border-4 border-white bg-blue-50">
+                        <img src="assets/images/aboutdoctor.png" alt="Dr. ALM Jameel" class="w-full h-auto object-contain transition-transform duration-700 group-hover:scale-110">
+                        <div class="absolute bottom-0 left-0 right-0 bg-blue-900/90 text-white text-center py-2 text-xs font-bold">
+                            Founder: Late Dr. A.L.M. Jameel (MBBS, FRCOG)
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full lg:w-7/12">
+                    <div class="border-l-4 border-blue-900 pl-6">
+                        <p class="font-bold text-blue-900 text-xl mb-3">The Legacy of Our Founder</p>
+                        <p class="text-gray-700 text-lg leading-relaxed text-justify">
+                            The story of **Dr. Jameel Memorial Hospital** begins with a man whose dedication to healing transformed an entire community. In **1978**, the late **Dr. A.L.M. Jameel (MBBS, FRCOG)** — the first doctor and consultant VOG in the Ampara District — founded the hospital with a clear and noble mission: to bring quality, accessible healthcare to the underserved people of Sri Lanka’s Eastern Province.
+                        </p>
+                        <p class="mt-3 text-gray-700 text-lg leading-relaxed text-justify">
+                            A respected physician, visionary leader, and tireless social advocate, Dr. Jameel was known not only for his medical expertise but also for his compassion and deep commitment to public welfare.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex flex-col lg:flex-row items-center gap-10 lg:gap-16">
+                <div class="w-full lg:w-5/12">
+                    <div class="relative group rounded-3xl overflow-hidden shadow-xl border-4 border-white bg-blue-50">
+                        <img src="assets/images/about.png" alt="Dr. M. Rizan Jameel" class="w-full h-auto object-contain transition-transform duration-700 group-hover:scale-110">
+                        <div class="absolute bottom-0 left-0 right-0 bg-blue-600/90 text-white text-center py-2 text-xs font-bold">
+                            Dr. M. Rizan Jameel (Consultant in Family Medicine)
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full lg:w-7/12">
+                    <div class="border-l-4 border-blue-600 pl-6 bg-slate-50 p-6 rounded-r-2xl shadow-sm">
+                        <h3 class="text-2xl font-bold text-blue-600 mb-3">Generations of Healing</h3>
+                        <p class="text-gray-700 text-lg leading-relaxed text-justify">
+                            Today, that vision is carried forward by **Dr. M. Rizan Jameel**, his son, a consultant in family medicine trained both locally and internationally. Under his leadership, the hospital has grown into a modern, multi-disciplinary medical facility serving thousands of patients each month with dedication, innovation, and care.
+                        </p>
+                        <p class="mt-3 text-gray-700 text-lg leading-relaxed text-justify">
+                            Together with a team of experienced professionals, Dr. M. Rizan Jameel has built upon his father’s legacy — expanding services, upgrading technology, and strengthening ties with local communities.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="flex flex-col lg:flex-row gap-10 items-stretch pt-10">
+            <div class="w-full lg:w-5/12">
+                <div class="relative h-full rounded-3xl overflow-hidden shadow-2xl bg-black border-2 border-gray-100">
+                    <video autoplay loop muted playsinline controls class="w-full h-full object-cover">
+                        <source src="assets/videos/about-video.mp4" type="video/mp4">
+                    </video>
+                </div>
+            </div>
+
+            <div class="w-full lg:w-7/12 space-y-4">
+                <div class="bg-blue-900 text-white p-6 rounded-2xl shadow-lg flex gap-5 items-center hover:-translate-y-1 transition-transform">
+                    <div class="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center shrink-0">
+                        <i class="fa fa-eye text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-1">Our Vision</h3>
+                        <p class="text-blue-100 text-sm leading-relaxed">To become a leading healthcare provider, recognized for delivering superior medical care and nursing services.</p>
+                    </div>
+                </div>
+
+                <div class="bg-blue-600 text-white p-6 rounded-2xl shadow-lg flex gap-5 items-center hover:-translate-y-1 transition-transform">
+                    <div class="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center shrink-0">
+                        <i class="fa fa-bullseye text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-1">Our Mission</h3>
+                        <p class="text-blue-50 text-sm leading-relaxed">To provide compassionate, patient-centered care of the highest quality, adhering to global standards.</p>
+                    </div>
+                </div>
+
+                <div class="bg-blue-500 text-white p-6 rounded-2xl shadow-lg flex gap-5 items-center hover:-translate-y-1 transition-transform">
+                    <div class="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center shrink-0">
+                        <i class="fa fa-list-check text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-1">Our Objective</h3>
+                        <p class="text-blue-50 text-sm leading-relaxed">To provide comprehensive healthcare without any discrimination, inspiring trust and confidence.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="py-8 px-6">
+    <div class="container mx-auto">
+        <div class="bg-[#1e3a8a] rounded-[40px] p-8 md:p-12 flex flex-col md:flex-row items-center justify-between gap-8 shadow-lg">
+            
+            <div class="max-w-2xl text-white text-center md:text-left">
+                <h2 class="text-2xl md:text-4xl font-bold mb-4">
+                    Contact us today to book a consultation
+                </h2>
+                <p class="text-sm md:text-base leading-relaxed opacity-90">
+                    It is our privilege to serve the people of the Eastern Province with integrity, compassion, and excellence.
+                </p>
+            </div>
+
+            <div class="flex-shrink-0">
+                <a href="#booking" class="inline-flex items-center gap-2 bg-[#ef4444] hover:bg-red-600 text-white font-bold py-4 px-8 rounded-full transition-all duration-300 uppercase tracking-wider text-sm md:text-base">
+                    BOOK APPOINTMENT ↗
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <section id="doctors" class="py-24 bg-blue-50">
+     <div class="container mx-auto px-6 text-center">
+       
+        <div class="mb-20">
+            <h2 class="text-4xl md:text-5xl font-black text-blue-900 mb-4">Our Specialist Doctors</h2>
+            <p class="text-gray-600 max-w-2xl mx-auto leading-relaxed">
+                "Your Health in the Hands of Trusted Professionals. Find and Book Appointments with the Best Specialists in the Eastern Province."
+            </p>
+        </div>
+
+
+        <div class="space-y-20">
+
+
+            <div class="space-y-10">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="h-1 w-16 bg-blue-600 rounded-full"></div>
+                    <h3 class="text-2xl md:text-3xl font-bold text-blue-900 uppercase tracking-wide">Consultant Obstetrician & Gynaecologist (VOG)</h3>
+                </div>
+               
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 xl:grid-cols-5 gap-6">
+                    <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2">
+                        <div class="bg-blue-50 p-6 flex items-center justify-center">
+                            <img src="assets/images/avtr.jpeg" alt="Avatar Dr. RAZEEN" class="w-full h-48 object-contain">
+                        </div>
+                        <div class="p-6 text-left flex-grow">
+                            <h4 class="text-lg font-bold text-blue-900 leading-tight">DR. H.M RAZEEN MOHAMED</h4>
+                            <p class="text-xs text-blue-600 font-semibold mt-1 mb-5">MBBS, MD [Sri Lanka] MSLCOG, MRCOG [UK] Consultant Obstetrician & Gynaecologist</p>
+                            <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+                        </div>
+                    </div>
+
+
+                    <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2">
+                        <div class="bg-blue-50 p-6 flex items-center justify-center">
+                            <img src="assets/images/avtr.jpeg" alt="Avatar Dr. FAIZ" class="w-full h-48 object-contain">
+                        </div>
+                        <div class="p-6 text-left flex-grow">
+                            <h4 class="text-lg font-bold text-blue-900 leading-tight">Dr. MSM. FAIZ</h4>
+                            <p class="text-xs text-blue-600 font-semibold mt-1 mb-5">MBBS, MD. (Obs & Gye), Consultant Obstetrician & Gynaecologist</p>
+                            <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+                        </div>
+                    </div>
+
+
+                    <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2">
+                        <div class="bg-blue-50 p-6 flex items-center justify-center">
+                            <img src="assets/images/avtr.jpeg" alt="Avatar Dr. VITHANAGE" class="w-full h-48 object-contain">
+                        </div>
+                        <div class="p-6 text-left flex-grow">
+                            <h4 class="text-lg font-bold text-blue-900 leading-tight">Dr. RAJEEV R. VITHANAGE</h4>
+                            <p class="text-xs text-blue-600 font-semibold mt-1 mb-5">MBBS, [SL], MD. (Obs & Gyn), MSLCOG, MRCOG [UK] Consultant Obstetrician & Gynaecologist</p>
+                            <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+                        </div>
+                    </div>
+
+
+                    <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2">
+                        <div class="bg-blue-50 p-6 flex items-center justify-center">
+                            <img src="assets/images/avtr.jpeg" alt="Avatar Dr. RANSIRI" class="w-full h-48 object-contain">
+                        </div>
+                        <div class="p-6 text-left flex-grow">
+                            <h4 class="text-lg font-bold text-blue-900 leading-tight">Dr. LASANTHA RANSIRI</h4>
+                            <p class="text-xs text-blue-600 font-semibold mt-1 mb-5">MBBS [Colombo], MD [Obs & Gyn] MSLCOG. - Consultant Obstetrician & Gynaecologist</p>
+                            <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+                        </div>
+                    </div>
+
+
+                    <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2">
+                        <div class="bg-blue-50 p-6 flex items-center justify-center">
+                            <img src="assets/images/avtr.jpeg" alt="Avatar Dr. DAYANANDA" class="w-full h-48 object-contain">
+                        </div>
+                        <div class="p-6 text-left flex-grow">
+                            <h4 class="text-lg font-bold text-blue-900 leading-tight">DR. UDARA C. DAYANANDA</h4>
+                            <p class="text-xs text-blue-600 font-semibold mt-1 mb-5">MBBS (COL) MD (Obs & Gyn)[COL] Consultant Obstetrician & Gynaecologist EVERYDAY</p>
+                            <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="space-y-10">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="h-1 w-16 bg-blue-600 rounded-full"></div>
+                    <h3 class="text-2xl md:text-3xl font-bold text-blue-900 uppercase tracking-wide">Consultant Physician (VP)</h3>
+                </div>
+               
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2">
+                        <div class="bg-blue-50 p-6 flex items-center justify-center">
+                            <img src="assets/images/avtr.jpeg" alt="Avatar Prof. UMAKANTH" class="w-full h-48 object-contain">
+                        </div>
+                        <div class="p-6 text-left flex-grow">
+                            <h4 class="text-lg font-bold text-blue-900 leading-tight">Prof. M. UMAKANTH</h4>
+                            <p class="text-xs text-blue-600 font-semibold mt-1 mb-5">MBBS, MD (Col), MRCP (UK), MRCP (LON), FRCP (EDIN), FCCP (SL), FACP (USA) Dip. in Diabetes (Liverpool) Senior Consultant Physician</p>
+                            <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+                        </div>
+                    </div>
+
+
+                    <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2">
+                        <div class="bg-blue-50 p-6 flex items-center justify-center">
+                            <img src="assets/images/avtr.jpeg" alt="Avatar Dr. SUHAIB" class="w-full h-48 object-contain">
+                        </div>
+                        <div class="p-6 text-left flex-grow">
+                            <h4 class="text-lg font-bold text-blue-900 leading-tight">M. N. M. SUHAIB</h4>
+                            <p class="text-xs text-blue-600 font-semibold mt-1 mb-5">MBBS (SL), MD [COL] Consultant Physician</p>
+                            <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+                        </div>
+                    </div>
+
+
+                    <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2">
+                        <div class="bg-blue-50 p-6 flex items-center justify-center">
+                            <img src="assets/images/avtr.jpeg" alt="Avatar Dr. SAFEEK" class="w-full h-48 object-contain">
+                        </div>
+                        <div class="p-6 text-left flex-grow">
+                            <h4 class="text-lg font-bold text-blue-900 leading-tight">Dr. ILM. SAFEEK</h4>
+                            <p class="text-xs text-blue-600 font-semibold mt-1 mb-5">MBBS (SL), MD, MRCP [UK] Consultant Physician</p>
+                            <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+                        </div>
+                    </div>
+
+
+                    <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2">
+                        <div class="bg-blue-50 p-6 flex items-center justify-center">
+                            <img src="assets/images/avtr.jpeg" alt="Avatar Dr. YUSUF" class="w-full h-48 object-contain">
+                        </div>
+                        <div class="p-6 text-left flex-grow">
+                            <h4 class="text-lg font-bold text-blue-900 leading-tight">Dr. M. N. M YUSUF</h4>
+                            <p class="text-xs text-blue-600 font-semibold mt-1 mb-5">MBBS (Col), MD [SL], MRCP (UK), MRCP in Diabetes & Endocrine Consultant Physician</p>
+                            <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+                        </div>
+                    </div>
+
+
+                    <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2">
+                        <div class="bg-blue-50 p-6 flex items-center justify-center">
+                            <img src="assets/images/avtr.jpeg" alt="Avatar Dr. BASITH" class="w-full h-48 object-contain">
+                        </div>
+                        <div class="p-6 text-left flex-grow">
+                            <h4 class="text-lg font-bold text-blue-900 leading-tight">Dr. MM. BASITH</h4>
+                            <p class="text-xs text-blue-600 font-semibold mt-1 mb-5">MBBS [SL] MD [Col] Consultant Physician</p>
+                            <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+                        </div>
+                    </div>
+
+
+                    <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2">
+                        <div class="bg-blue-50 p-6 flex items-center justify-center">
+                            <img src="assets/images/avtr.jpeg" alt="Avatar Dr. ANFAS" class="w-full h-48 object-contain">
+                        </div>
+                        <div class="p-6 text-left flex-grow">
+                            <h4 class="text-lg font-bold text-blue-900 leading-tight">Dr. AAM. ANFAS</h4>
+                            <p class="text-xs text-blue-600 font-semibold mt-1 mb-5">MBBS [SL], MD [Col] Consultant Physician</p>
+                            <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+                        </div>
+                    </div>
+
+
+                    <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2">
+                        <div class="bg-blue-50 p-6 flex items-center justify-center">
+                            <img src="assets/images/avtr.jpeg" alt="Avatar Dr. SATHYASAGARAN" class="w-full h-48 object-contain">
+                        </div>
+                        <div class="p-6 text-left flex-grow">
+                            <h4 class="text-lg font-bold text-blue-900 leading-tight">Dr. N. SATHYASAGARAN</h4>
+                            <p class="text-xs text-blue-600 font-semibold mt-1 mb-5">MBBS (Jafna), MD [Col] Consultant Physician</p>
+                            <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+                        </div>
+                    </div>
+
+
+                    <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2">
+                        <div class="bg-blue-50 p-6 flex items-center justify-center">
+                            <img src="assets/images/avtr.jpeg" alt="Avatar Dr. HASSAN" class="w-full h-48 object-contain">
+                        </div>
+                        <div class="p-6 text-left flex-grow">
+                            <h4 class="text-lg font-bold text-blue-900 leading-tight">DR. AZMY HASSAN</h4>
+                            <p class="text-xs text-blue-600 font-semibold mt-1 mb-5">MBBS [SL], MD [Col] Consultant Physician</p>
+                            <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="space-y-10">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="h-1 w-16 bg-blue-600 rounded-full"></div>
+                    <h3 class="text-2xl md:text-3xl font-bold text-blue-900 uppercase tracking-wide">Consultant Paediatrician</h3>
+                </div>
+               
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2">
+                        <div class="bg-blue-50 p-6 flex items-center justify-center">
+                            <img src="assets/images/avtr.jpeg" alt="Avatar Dr. ASHHAR" class="w-full h-48 object-contain">
+                        </div>
+                        <div class="p-6 text-left flex-grow">
+                            <h4 class="text-lg font-bold text-blue-900 leading-tight">DR. SM. ASHHAR MOHAMED</h4>
+                            <p class="text-xs text-blue-600 font-semibold mt-1 mb-5">MBBS (Col), DCH (Col), MD - Paediatrics (Col) Consultant Paediatrician</p>
+                            <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+                        </div>
+                    </div>
+
+
+                    <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2">
+                        <div class="bg-blue-50 p-6 flex items-center justify-center">
+                            <img src="assets/images/avtr.jpeg" alt="Avatar Dr. VIJAYAKANTH" class="w-full h-48 object-contain">
+                        </div>
+                        <div class="p-6 text-left flex-grow">
+                            <h4 class="text-lg font-bold text-blue-900 leading-tight">Dr. V. VIJAYAKANTH</h4>
+                            <p class="text-xs text-blue-600 font-semibold mt-1 mb-5">MBBS (Col), DCH (Col), MD- Paediatrics (Col) - Consultant Paediatrician</p>
+                            <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+                        </div>
+                    </div>
+
+
+                    <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2">
+                        <div class="bg-blue-50 p-6 flex items-center justify-center">
+                            <img src="assets/images/avtr.jpeg" alt="Avatar Dr. LUCKSHANTH" class="w-full h-48 object-contain">
+                        </div>
+                        <div class="p-6 text-left flex-grow">
+                            <h4 class="text-lg font-bold text-blue-900 leading-tight">Dr. AC. LUCKSHANTH</h4>
+                            <p class="text-xs text-blue-600 font-semibold mt-1 mb-5">MBBS (SL) MD -Paediatric. [Col] Consultant Paediatrician</p>
+                            <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+                        </div>
+                    </div>
+
+
+                    <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2">
+                        <div class="bg-blue-50 p-6 flex items-center justify-center">
+                            <img src="assets/images/avtr.jpeg" alt="Avatar Dr. SIVAKANTHAN" class="w-full h-48 object-contain">
+                        </div>
+                        <div class="p-6 text-left flex-grow">
+                            <h4 class="text-lg font-bold text-blue-900 leading-tight">Dr. K. SIVAKANTHAN</h4>
+                            <p class="text-xs text-blue-600 font-semibold mt-1 mb-5">MBBS [SL], DCH (SL, MD [Paediatric][SL, Fellowship in Paediatric. [Australia] Senior Consultant Paediatrician)</p>
+                            <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="space-y-10">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="h-1 w-16 bg-blue-600 rounded-full"></div>
+                    <h3 class="text-2xl md:text-3xl font-bold text-blue-900 uppercase tracking-wide">Consultant General Surgeon</h3>
+                </div>
+               
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2">
+                        <div class="bg-blue-50 p-6 flex items-center justify-center">
+                            <img src="assets/images/avtr.jpeg" alt="Avatar Dr. SAMEEM" class="w-full h-48 object-contain">
+                        </div>
+                        <div class="p-6 text-left flex-grow">
+                            <h4 class="text-lg font-bold text-blue-900 leading-tight">Dr. A.W.M. SAMEEM</h4>
+                            <p class="text-xs text-blue-600 font-semibold mt-1 mb-5">MBBS,[SL], MD (Surgery), FMAS [India], MRCS [Eng]m, Dip. in Kaperocopy surgery [France], Fellowship in Colorectal surgery [Singapore], Fellowship in Endoscopy & ERCP [India] Consultant General Surgeon</p>
+                            <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+                        </div>
+                    </div>
+
+
+                    <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2">
+                        <div class="bg-blue-50 p-6 flex items-center justify-center">
+                            <img src="assets/images/avtr.jpeg" alt="Avatar Dr. SWARNAN" class="w-full h-48 object-contain">
+                        </div>
+                        <div class="p-6 text-left flex-grow">
+                            <h4 class="text-lg font-bold text-blue-900 leading-tight">Dr. S. ANTON SWARNAN</h4>
+                            <p class="text-xs text-blue-600 font-semibold mt-1 mb-5">MBBS, MD, MRCS [EDIN], MRCS [Glasco] I,FICS [USA], FMASI Consultant General.Surgeon</p>
+                            <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+                        </div>
+                    </div>
+
+
+                    <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2">
+                        <div class="bg-blue-50 p-6 flex items-center justify-center">
+                            <img src="assets/images/avtr.jpeg" alt="Avatar DR. FIRNAS" class="w-full h-48 object-contain">
+                        </div>
+                        <div class="p-6 text-left flex-grow">
+                            <h4 class="text-lg font-bold text-blue-900 leading-tight">DR. FIRNAS</h4>
+                            <p class="text-xs text-blue-600 font-semibold mt-1 mb-5">MBBS [SL] MD (Surgery) MRCS [UK] Consultant General Surgeon</p>
+                            <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="space-y-10">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="h-1 w-16 bg-blue-600 rounded-full"></div>
+                    <h3 class="text-2xl md:text-3xl font-bold text-blue-900 uppercase tracking-wide">Consultant Radiologist</h3>
+                </div>
+               
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2">
+                        <div class="bg-blue-50 p-6 flex items-center justify-center">
+                            <img src="assets/images/avtr.jpeg" alt="Avatar Dr. HITHAYA" class="w-full h-48 object-contain">
+                        </div>
+                        <div class="p-6 text-left flex-grow">
+                            <h4 class="text-lg font-bold text-blue-900 leading-tight">DR. HITHAYA THAJUDEEN</h4>
+                            <p class="text-xs text-blue-600 font-semibold mt-1 mb-5">MBBS [COL], MD (Radiology) Consultant Radiologist</p>
+                            <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+                        </div>
+                    </div>
+
+
+                    <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2">
+                        <div class="bg-blue-50 p-6 flex items-center justify-center">
+                            <img src="assets/images/avtr.jpeg" alt="Avatar Dr. SANGEETHA" class="w-full h-48 object-contain">
+                        </div>
+                        <div class="p-6 text-left flex-grow">
+                            <h4 class="text-lg font-bold text-blue-900 leading-tight">DR. SANGEETHA A.S.</h4>
+                            <p class="text-xs text-blue-600 font-semibold mt-1 mb-5">MBBS, MD - Radiology [Col] Consultant Radiologist</p>
+                            <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+                        </div>
+                    </div>
+
+
+                    <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2">
+                        <div class="bg-blue-50 p-6 flex items-center justify-center">
+                            <img src="assets/images/avtr.jpeg" alt="Avatar Dr. SARULATHAN" class="w-full h-48 object-contain">
+                        </div>
+                        <div class="p-6 text-left flex-grow">
+                            <h4 class="text-lg font-bold text-blue-900 leading-tight">Dr. G. SARULATHAN</h4>
+                            <p class="text-xs text-blue-600 font-semibold mt-1 mb-5">MBBS (Jafna), MD - Radiology [Col] Consultant Radiologist</p>
+                            <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+                        </div>
+                    </div>
+
+
+                    <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2">
+                        <div class="bg-blue-50 p-6 flex items-center justify-center">
+                            <img src="assets/images/avtr.jpeg" alt="Avatar Dr. FASOOHA" class="w-full h-48 object-contain">
+                        </div>
+                        <div class="p-6 text-left flex-grow">
+                            <h4 class="text-lg font-bold text-blue-900 leading-tight">DR. FASOOHA</h4>
+                            <p class="text-xs text-blue-600 font-semibold mt-1 mb-5">MBBS [SL], MD Radiology(Col) Consultant Radiologist</p>
+                            <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+<div class="space-y-10 mb-16">
+    <div class="flex items-center gap-4 mb-8">
+        <div class="h-1 w-16 bg-blue-600 rounded-full"></div>
+        <h3 class="text-2xl md:text-3xl font-bold text-blue-900 uppercase tracking-wide">Consultant Orthopaedic Surgeon</h3>
+    </div>
+    
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2">
+            <div class="bg-blue-50 p-6 flex items-center justify-center">
+                <img src="assets/images/avtr.jpeg" alt="Dr. VIMALARAJAN" class="w-full h-48 object-contain">
+            </div>
+            <div class="p-6 text-left flex-grow">
+                <h4 class="text-lg font-bold text-blue-900 leading-tight">Dr. R. VIMALARAJAN</h4>
+                <p class="text-xs text-blue-600 font-semibold mt-1 mb-5">MBBS, MD ORTHO (Col) MRCP (EDIN) Consultant Ortho. Surgeon</p>
+                <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2">
+            <div class="bg-blue-50 p-6 flex items-center justify-center">
+                <img src="assets/images/avtr.jpeg" alt="Dr. KALAVENTHAN" class="w-full h-48 object-contain">
+            </div>
+            <div class="p-6 text-left flex-grow">
+                <h4 class="text-lg font-bold text-blue-900 leading-tight">Dr. P. KALAVENTHAN</h4>
+                <p class="text-xs text-blue-600 font-semibold mt-1 mb-5">MBBS (Jafna), MD [Col], Fellowship in Spinal Surgery Consultant Ortho. Surgeon</p>
+                <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2">
+            <div class="bg-blue-50 p-6 flex items-center justify-center">
+                <img src="assets/images/avtr.jpeg" alt="Dr. VARUNPRESANTH" class="w-full h-48 object-contain">
+            </div>
+            <div class="p-6 text-left flex-grow">
+                <h4 class="text-lg font-bold text-blue-900 leading-tight">Dr. S. VARUNPRESANTH</h4>
+                <p class="text-xs text-blue-600 font-semibold mt-1 mb-5">MBBS, MD (Orthopaedics) Consultant Ortho. Surgeon</p>
+                <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2">
+            <div class="bg-blue-50 p-6 flex items-center justify-center">
+                <img src="assets/images/avtr.jpeg" alt="AHMED NIHAJ" class="w-full h-48 object-contain">
+            </div>
+            <div class="p-6 text-left flex-grow">
+                <h4 class="text-lg font-bold text-blue-900 leading-tight">AHMED NIHAJ</h4>
+                <p class="text-xs text-blue-600 font-semibold mt-1 mb-5">MBBS, MD [Orthopedic] DISCOT, FEBOT, FRCSED (Trauma & Orthopedic) Consultant Ortho. Surgeon</p>
+                <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+            </div>
+        </div>
+    </div></div></div> <section id="other-doctors" class="py-12 bg-gray-50">
+    <div class="container mx-auto px-6">
+        
+        <div class="flex items-center gap-4 mb-10">
+            <div class="h-1 w-16 bg-blue-600 rounded-full"></div>
+            <h3 class="text-2xl md:text-3xl font-bold text-blue-900 uppercase tracking-wide">Other Consultants & Doctors</h3>
+        </div> 
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+            
+            <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2 h-full">
+                <div class="bg-blue-50 p-6 flex items-center justify-center">
+                    <img src="assets/images/avtr.jpeg" alt="Dr. IL. MAHIL" class="w-full h-48 object-contain">
+                </div>
+                <div class="p-6 text-center flex-grow flex flex-col justify-between bg-blue-900 text-white">
+                    <div>
+                        <p class="text-sm font-semibold mb-1">Dermatologist</p>
+                        <h4 class="text-lg font-bold leading-tight uppercase mb-2">Dr. IL. MAHIL</h4>
+                        <p class="text-[10px] leading-relaxed opacity-90 mb-4 uppercase">MBBS [SL], DTCD [Col] MD [Dermatology] (UK) Consultant Dermatologist</p>
+                    </div>
+                    <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2 h-full">
+                <div class="bg-blue-50 p-6 flex items-center justify-center">
+                    <img src="assets/images/avtr.jpeg" alt="Dr. NAWSHAD ALI" class="w-full h-48 object-contain">
+                </div>
+                <div class="p-6 text-center flex-grow flex flex-col justify-between bg-blue-900 text-white">
+                    <div>
+                        <p class="text-sm font-semibold mb-1">Cardiologist</p>
+                        <h4 class="text-lg font-bold leading-tight uppercase mb-2">Dr. MA. NAWSHAD ALI</h4>
+                        <p class="text-[10px] leading-relaxed opacity-90 mb-4 uppercase">MBBS (SL), MD (Col), MRCP [UK], SCCT, ACCREDITED IN CARDIAC CT (USA)</p>
+                    </div>
+                    <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2 h-full">
+                <div class="bg-blue-50 p-6 flex items-center justify-center">
+                    <img src="assets/images/avtr.jpeg" alt="Dr. S. VINOTHAN" class="w-full h-48 object-contain">
+                </div>
+                <div class="p-6 text-center flex-grow flex flex-col justify-between bg-blue-900 text-white">
+                    <div>
+                        <p class="text-sm font-semibold mb-1">Cardiologist</p>
+                        <h4 class="text-lg font-bold leading-tight uppercase mb-2">Dr. S. VINOTHAN</h4>
+                        <p class="text-[10px] leading-relaxed opacity-90 mb-4 uppercase">MBBS (Jaf), MD [Col], MRCP (UK) Consultant Cardiologist</p>
+                    </div>
+                    <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2 h-full">
+                <div class="bg-blue-50 p-6 flex items-center justify-center">
+                    <img src="assets/images/avtr.jpeg" alt="Dr. AGM. JURAIJ" class="w-full h-48 object-contain">
+                </div>
+                <div class="p-6 text-center flex-grow flex flex-col justify-between bg-blue-900 text-white">
+                    <div>
+                        <p class="text-sm font-semibold mb-1">Psychiatrist</p>
+                        <h4 class="text-lg font-bold leading-tight uppercase mb-2">Dr. AGM. JURAIJ</h4>
+                        <p class="text-[10px] leading-relaxed opacity-90 mb-4 uppercase">MBBS (SL), MD (Psychiatry) Consultant Psychiatrist</p>
+                    </div>
+                    <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+                </div>
+            </div>
+<div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2 h-full">
+    <div class="bg-blue-50 p-6 flex items-center justify-center">
+        <img src="assets/images/avtr.jpeg" alt="Dr. MNM. NABIL" class="w-full h-48 object-contain">
+    </div>
+    <div class="p-6 text-center flex-grow flex flex-col justify-between bg-blue-900 text-white">
+        <div>
+            <p class="text-sm font-semibold mb-1">Urology Surgeon</p>
+            <h4 class="text-lg font-bold leading-tight uppercase mb-2">Dr. MNM. NABIL</h4>
+            <p class="text-[10px] leading-relaxed opacity-90 mb-4 uppercase">MBBS (SL), MD (Urology) MRCS [GLASCO], CST in UROLOGY [CSSL] Consultant Urologist</p>
+        </div>
+        <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+    </div>
+</div>
+
+<div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2 h-full">
+    <div class="bg-blue-50 p-6 flex items-center justify-center">
+        <img src="assets/images/avtr.jpeg" alt="Dr. PRABATH PATHIRATHNA" class="w-full h-48 object-contain">
+    </div>
+    <div class="p-6 text-center flex-grow flex flex-col justify-between bg-blue-900 text-white">
+        <div>
+            <p class="text-sm font-semibold mb-1">Urology Surgeon</p>
+            <h4 class="text-lg font-bold leading-tight uppercase mb-2">Dr. PRABATH PATHIRATHNA</h4>
+            <p class="text-[10px] leading-relaxed opacity-90 mb-4 uppercase">MBBS, MS (Urology) MRCS Consultant Urologist</p>
+        </div>
+        <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+    </div>
+</div>
+
+<div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2 h-full">
+    <div class="bg-blue-50 p-6 flex items-center justify-center">
+        <img src="assets/images/avtr.jpeg" alt="Dr. R. MANMATHAN" class="w-full h-48 object-contain">
+    </div>
+    <div class="p-6 text-center flex-grow flex flex-col justify-between bg-blue-900 text-white">
+        <div>
+            <p class="text-sm font-semibold mb-1">Respiratory Physician</p>
+            <h4 class="text-lg font-bold leading-tight uppercase mb-2">Dr. R. MANMATHAN</h4>
+            <p class="text-[10px] leading-relaxed opacity-90 mb-4 uppercase">MBBS (EUSL), MD (Col) MRCP [SCE-UK], HERMES Consultant Chest Physician</p>
+        </div>
+        <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+    </div>
+</div>
+
+<div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2 h-full">
+    <div class="bg-blue-50 p-6 flex items-center justify-center">
+        <img src="assets/images/avtr.jpeg" alt="Dr. GP. ATHUKORALA" class="w-full h-48 object-contain">
+    </div>
+    <div class="p-6 text-center flex-grow flex flex-col justify-between bg-blue-900 text-white">
+        <div>
+            <p class="text-sm font-semibold mb-1">Respiratory Physician</p>
+            <h4 class="text-lg font-bold leading-tight uppercase mb-2">Dr. GP. ATHUKORALA</h4>
+            <p class="text-[10px] leading-relaxed opacity-90 mb-4 uppercase">MBBS (SL), MD (Col) Consultant Chest Physician</p>
+        </div>
+        <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+    </div>
+</div>
+<div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2 h-full">
+    <div class="bg-blue-50 p-6 flex items-center justify-center">
+        <img src="assets/images/avtr.jpeg" alt="Dr. SBAM. MUJAHITH" class="w-full h-48 object-contain">
+    </div>
+    <div class="p-6 text-center flex-grow flex flex-col justify-between bg-blue-900 text-white">
+        <div>
+            <p class="text-sm font-semibold mb-1">Nephrologist</p>
+            <h4 class="text-lg font-bold leading-tight uppercase mb-2">Dr. SBAM. MUJAHITH</h4>
+            <p class="text-[10px] leading-relaxed opacity-90 mb-4 uppercase">MBBS [SL] MD [Nephrology] MRCP [UK], MRCP [LON] ESENeph / MRCP [Nephro] Consultant Nephrologist</p>
+        </div>
+        <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+    </div>
+</div>
+
+<div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2 h-full">
+    <div class="bg-blue-50 p-6 flex items-center justify-center">
+        <img src="assets/images/avtr.jpeg" alt="Dr. S. RAGAVAN" class="w-full h-48 object-contain">
+    </div>
+    <div class="p-6 text-center flex-grow flex flex-col justify-between bg-blue-900 text-white">
+        <div>
+            <p class="text-sm font-semibold mb-1">Neuro Surgeon</p>
+            <h4 class="text-lg font-bold leading-tight uppercase mb-2">Dr. S. RAGAVAN</h4>
+            <p class="text-[10px] leading-relaxed opacity-90 mb-4 uppercase">MBBS(SL) MD(Surgery), MRCS(UK) Consultant Neuro Surgeon</p>
+        </div>
+        <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+    </div>
+</div>
+
+<div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2 h-full">
+    <div class="bg-blue-50 p-6 flex items-center justify-center">
+        <img src="assets/images/avtr.jpeg" alt="Dr. SIDESH HENDAVITHARANA" class="w-full h-48 object-contain">
+    </div>
+    <div class="p-6 text-center flex-grow flex flex-col justify-between bg-blue-900 text-white">
+        <div>
+            <p class="text-sm font-semibold mb-1">Eye Surgeon</p>
+            <h4 class="text-lg font-bold leading-tight uppercase mb-2">Dr. SIDESH HENDAVITHARANA</h4>
+            <p class="text-[10px] leading-relaxed opacity-90 mb-4 uppercase">MBBS (SL) – MS (Opthalmo) MRCS [UK] Consultant Eye Surgeon</p>
+        </div>
+        <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+    </div>
+</div>
+
+<div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2 h-full">
+    <div class="bg-blue-50 p-6 flex items-center justify-center">
+        <img src="assets/images/avtr.jpeg" alt="Dr. VAKEESWARAN" class="w-full h-48 object-contain">
+    </div>
+    <div class="p-6 text-center flex-grow flex flex-col justify-between bg-blue-900 text-white">
+        <div>
+            <p class="text-sm font-semibold mb-1">ENT Surgeon</p>
+            <h4 class="text-lg font-bold leading-tight uppercase mb-2">Dr. VAKEESWARAN</h4>
+            <p class="text-[10px] leading-relaxed opacity-90 mb-4 uppercase">MBBS (COL), MD (COL) Consultant ENT Surgeon</p>
+        </div>
+        <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+    </div>
+</div>
+<div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2 h-full">
+    <div class="bg-blue-50 p-6 flex items-center justify-center">
+        <img src="assets/images/avtr.jpeg" alt="DR. AHMED AATHIF" class="w-full h-48 object-contain">
+    </div>
+    <div class="p-6 text-center flex-grow flex flex-col justify-between bg-blue-900 text-white">
+        <div>
+            <p class="text-sm font-semibold mb-1">Neurologist</p>
+            <h4 class="text-lg font-bold leading-tight uppercase mb-2">DR. AHMED AATHIF</h4>
+            <p class="text-[10px] leading-relaxed opacity-90 mb-4 uppercase">MBBS (SL), MD [Col] Consultant Neurologist</p>
+        </div>
+        <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+    </div>
+</div>
+
+<div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2 h-full">
+    <div class="bg-blue-50 p-6 flex items-center justify-center">
+        <img src="assets/images/avtr.jpeg" alt="DR. V. VIGITHARAN" class="w-full h-48 object-contain">
+    </div>
+    <div class="p-6 text-center flex-grow flex flex-col justify-between bg-blue-900 text-white">
+        <div>
+            <p class="text-sm font-semibold mb-1">Gastroenterologist</p>
+            <h4 class="text-lg font-bold leading-tight uppercase mb-2">DR. V. VIGITHARAN</h4>
+            <p class="text-[10px] leading-relaxed opacity-90 mb-4 uppercase">MBBS, MD [Medicine] [Col] Consultant Gastroenterologist & Hepatologist</p>
+        </div>
+        <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+    </div>
+</div>
+
+<div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2 h-full">
+    <div class="bg-blue-50 p-6 flex items-center justify-center">
+        <img src="assets/images/avtr.jpeg" alt="DR. UL SARAFDEEN" class="w-full h-48 object-contain">
+    </div>
+    <div class="p-6 text-center flex-grow flex flex-col justify-between bg-blue-900 text-white">
+        <div>
+            <p class="text-sm font-semibold mb-1">Senior Psychiatric Counsellor</p>
+            <h4 class="text-lg font-bold leading-tight uppercase mb-2">DR. UL SARAFDEEN</h4>
+            <p class="text-[10px] leading-relaxed opacity-90 mb-4 uppercase">MBBS (Col), PGD (Psychiatry), MSc (Psychiatry) Senior Psychiatric Counsellor</p>
+        </div>
+        <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+    </div>
+</div>
+
+<div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2 h-full">
+    <div class="bg-blue-50 p-6 flex items-center justify-center">
+        <img src="assets/images/avtr.jpeg" alt="DR. MMM AJMIL" class="w-full h-48 object-contain">
+    </div>
+    <div class="p-6 text-center flex-grow flex flex-col justify-between bg-blue-900 text-white">
+        <div>
+            <p class="text-sm font-semibold mb-1">Fellowship (Diabetes)</p>
+            <h4 class="text-lg font-bold leading-tight uppercase mb-2">DR. MMM AJMIL</h4>
+            <p class="text-[10px] leading-relaxed opacity-90 mb-4 uppercase">MBBS[SL], DEM (Col) Fellowship (Diabetes)</p>
+        </div>
+        <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+    </div>
+</div>
+<div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2 h-full">
+    <div class="bg-blue-50 p-6 flex items-center justify-center">
+        <img src="assets/images/avtr.jpeg" alt="DR. MHK. ZANUZ" class="w-full h-48 object-contain">
+    </div>
+    <div class="p-6 text-center flex-grow flex flex-col justify-between bg-blue-900 text-white">
+        <div>
+            <p class="text-sm font-semibold mb-1">OPD</p>
+            <h4 class="text-lg font-bold leading-tight uppercase mb-2">DR. MHK. ZANUZ</h4>
+            <p class="text-[10px] leading-relaxed opacity-90 mb-4 uppercase">MBBS (SL) – OPD & CIRCUMCISION Outpatient Department and Kathna</p>
+        </div>
+        <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+    </div>
+</div>
+
+<div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 border border-blue-100 flex flex-col group hover:-translate-y-2 h-full">
+    <div class="bg-blue-50 p-6 flex items-center justify-center">
+        <img src="assets/images/avtr.jpeg" alt="DR. MJZM JAMALDEEN" class="w-full h-48 object-contain">
+    </div>
+    <div class="p-6 text-center flex-grow flex flex-col justify-between bg-blue-900 text-white">
+        <div>
+            <p class="text-sm font-semibold mb-1">OPD & ETU</p>
+            <h4 class="text-lg font-bold leading-tight uppercase mb-2">DR. MJZM JAMALDEEN</h4>
+            <p class="text-[10px] leading-relaxed opacity-90 mb-4 uppercase">MBBS (SL)</p>
+        </div>
+        <a href="#booking" class="block w-full bg-red-500 hover:bg-red-600 text-white text-center py-2 rounded-xl font-bold text-sm transition uppercase tracking-wider">Appointment ↗</a>
+    </div>
+</div>
+        </div> </div> </section>
+
+        <section class="py-12 px-6">
+    <div class="container mx-auto">
+        <div class="bg-[#1e3a8a] rounded-[40px] p-8 md:p-12 flex flex-col md:flex-row items-center justify-between gap-8 mt-16 shadow-lg">
+            
+            <div class="max-w-2xl text-white text-center md:text-left">
+                <h2 class="text-2xl md:text-4xl font-bold mb-4">
+                    Contact us today to book a consultation
+                </h2>
+                <p class="text-sm md:text-base leading-relaxed opacity-90">
+                    It is our privilege to serve the people of the Eastern Province with integrity, compassion, and excellence. We remain committed to upholding the values and vision of our founder while advancing healthcare for generations to come.
+                </p>
+            </div>
+
+            <div class="flex-shrink-0">
+                <a href="#booking" class="inline-flex items-center gap-2 bg-[#ef4444] hover:bg-red-600 text-white font-bold py-4 px-8 rounded-full transition-all duration-300 uppercase tracking-wider text-sm md:text-base">
+                    Book Appointment 
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                    </svg>
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <section id="services" class="py-20 bg-white">
+    <div class="container mx-auto px-4 text-center">
+        
+        <h2 class="text-4xl font-bold mb-4 text-blue-900 uppercase">Our Patient Services</h2>
+        <p class="text-gray-600 mb-4 max-w-2xl mx-auto">
+            We offer comprehensive medical and surgical services, including:
+        </p>
+        <p class="text-blue-500 mb-12 italic font-medium">மேலதிக விபரங்களுக்கு </p>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            
+            <div onclick="document.getElementById('cardio-modal').classList.remove('hidden')" class="cursor-pointer p-8 bg-gray-50 rounded-3xl border-b-4 border-blue-600 hover:shadow-2xl hover:-translate-y-2 transition-all flex flex-col items-center">
+    <i class="fa-solid fa-heart-pulse text-5xl mb-6 text-blue-600"></i>
+    <h5 class="text-lg font-bold mb-2 uppercase">Cardiology & Heart Care</h5>
+    <p class="text-sm text-gray-500">Expert care for your heart health.</p>
+</div>
+            <div onclick="document.getElementById('neuro-modal').classList.remove('hidden')" class="cursor-pointer p-8 bg-gray-50 rounded-3xl border-b-4 border-blue-600 hover:shadow-2xl hover:-translate-y-2 transition-all flex flex-col items-center text-center">
+    <i class="fa-solid fa-brain text-5xl mb-6 text-blue-600"></i>
+    <h5 class="text-lg font-bold mb-2 uppercase">Neurology & Stroke Management</h5>
+    <p class="text-sm text-gray-500 italic">Expert Medical Support for Every Stage of Childhood</p>
+</div>
+            <div onclick="document.getElementById('gyna-modal').classList.remove('hidden')" class="cursor-pointer p-8 bg-gray-50 rounded-3xl border-b-4 border-blue-600 hover:shadow-2xl hover:-translate-y-2 transition-all flex flex-col items-center text-center">
+    <i class="fa-solid fa-venus text-5xl mb-6 text-blue-600"></i>
+    <h5 class="text-lg font-bold mb-2 uppercase">Obstetrics & Gynecology</h5>
+    <p class="text-sm text-gray-500 italic">Your Health in the Hands of Trusted Professionals</p>
+</div>
+
+            <div onclick="document.getElementById('pedia-modal').classList.remove('hidden')" class="cursor-pointer p-8 bg-gray-50 rounded-3xl border-b-4 border-blue-600 hover:shadow-2xl hover:-translate-y-2 transition-all flex flex-col items-center text-center">
+    <i class="fa-solid fa-baby-carriage text-5xl mb-6 text-blue-600"></i>
+    <h5 class="text-lg font-bold mb-2 uppercase">Pediatrics & Child Health</h5>
+    <p class="text-sm text-gray-500 italic">Expert Medical Support for Every Stage of Childhood</p>
+</div>
+
+            <div onclick="document.getElementById('surgery-modal').classList.remove('hidden')" class="cursor-pointer p-8 bg-gray-50 rounded-3xl border-b-4 border-blue-600 hover:shadow-2xl hover:-translate-y-2 transition-all flex flex-col items-center text-center">
+    <i class="fa-solid fa-scalpel-line text-5xl mb-6 text-blue-600"></i>
+    <h5 class="text-lg font-bold mb-2 uppercase">General & Laparoscopic Surgery</h5>
+    <p class="text-sm text-gray-500 italic">Safe, Skilled, and Compassionate Surgical Care</p>
+</div>
+
+    <div onclick="document.getElementById('ortho-modal').classList.remove('hidden')" class="cursor-pointer p-8 bg-gray-50 rounded-3xl border-b-4 border-blue-600 hover:shadow-2xl hover:-translate-y-2 transition-all flex flex-col items-center text-center">
+    <i class="fa-solid fa-bone text-5xl mb-6 text-blue-600"></i>
+    <h5 class="text-lg font-bold mb-2 uppercase">Orthopedics & Trauma Care</h5>
+    <p class="text-sm text-gray-500 italic">Comprehensive Care for Bones, Joints, and Muscles</p>
+</div>
+
+<div onclick="document.getElementById('eye-modal').classList.remove('hidden')" class="cursor-pointer p-8 bg-gray-50 rounded-3xl border-b-4 border-blue-600 hover:shadow-2xl hover:-translate-y-2 transition-all flex flex-col items-center text-center">
+    <i class="fa-solid fa-eye text-5xl mb-6 text-blue-600"></i>
+    <h5 class="text-lg font-bold mb-2 uppercase">Eye Care Department</h5>
+    <p class="text-sm text-gray-500 italic">Comprehensive Diagnosis and Treatment for Vision</p>
+</div>
+
+     <div onclick="document.getElementById('gastro-modal').classList.remove('hidden')" class="cursor-pointer p-8 bg-gray-50 rounded-3xl border-b-4 border-blue-600 hover:shadow-2xl hover:-translate-y-2 transition-all flex flex-col items-center text-center">
+    <i class="fa-solid fa-stomach text-5xl mb-6 text-blue-600"></i>
+    <h5 class="text-lg font-bold mb-2 uppercase">Gastroenterology</h5>
+    <p class="text-sm text-gray-500 italic">Expert care for digestive and liver health</p>
+</div>       
+
+    <div onclick="document.getElementById('nephro-modal').classList.remove('hidden')" class="cursor-pointer p-8 bg-gray-50 rounded-3xl border-b-4 border-blue-600 hover:shadow-2xl hover:-translate-y-2 transition-all flex flex-col items-center text-center">
+    <i class="fa-solid fa-kidney text-5xl mb-6 text-blue-600"></i>
+    <h5 class="text-lg font-bold mb-2 uppercase">Nephrology & Diabetes</h5>
+    <p class="text-sm text-gray-500 italic">Expert care for hormonal, kidney, and metabolic health</p>
+</div>
+
+<div onclick="document.getElementById('derma-modal').classList.remove('hidden')" class="cursor-pointer p-8 bg-gray-50 rounded-3xl border-b-4 border-blue-600 hover:shadow-2xl hover:-translate-y-2 transition-all flex flex-col items-center text-center">
+    <i class="fa-solid fa-hand-holding-medical text-5xl mb-6 text-blue-600"></i>
+    <h5 class="text-lg font-bold mb-2 uppercase">Dermatology & Psychiatry</h5>
+    <p class="text-sm text-gray-500 italic">Expert Care for Skin, Hair, and Mental Wellness</p>
+</div>
+
+    <div onclick="document.getElementById('ent-modal').classList.remove('hidden')" class="cursor-pointer p-8 bg-gray-50 rounded-3xl border-b-4 border-blue-600 hover:shadow-2xl hover:-translate-y-2 transition-all flex flex-col items-center text-center">
+    <i class="fa-solid fa-ear-listen text-5xl mb-6 text-blue-600"></i>
+    <h5 class="text-lg font-bold mb-2 uppercase">ENT Care</h5>
+    <p class="text-sm text-gray-500 italic">Ear, Nose, Throat & Specialized Surgical Services</p>
+</div>
+
+    <div onclick="document.getElementById('physio-modal').classList.remove('hidden')" class="cursor-pointer p-8 bg-gray-50 rounded-3xl border-b-4 border-blue-600 hover:shadow-2xl hover:-translate-y-2 transition-all flex flex-col items-center text-center">
+    <i class="fa-solid fa-person-walking-rehab text-5xl mb-6 text-blue-600"></i>
+    <h5 class="text-lg font-bold mb-2 uppercase">Physiotherapy</h5>
+    <p class="text-sm text-gray-500 italic">Rehabilitation to Restore Strength & Mobility</p>
+</div>
+
+           <div onclick="document.getElementById('micu-modal').classList.remove('hidden')" class="cursor-pointer p-8 bg-gray-50 rounded-3xl border-b-4 border-blue-600 hover:shadow-2xl hover:-translate-y-2 transition-all flex flex-col items-center text-center">
+    <i class="fa-solid fa-bed-pulse text-5xl mb-6 text-blue-600"></i>
+    <h5 class="text-lg font-bold mb-2 uppercase">MICU Services</h5>
+    <p class="text-sm text-gray-500 italic">Specialized Care for Critical Monitoring</p>
+</div>
+
+    <div onclick="document.getElementById('lab-modal').classList.remove('hidden')" class="cursor-pointer p-8 bg-gray-50 rounded-3xl border-b-4 border-blue-600 hover:shadow-2xl hover:-translate-y-2 transition-all flex flex-col items-center text-center">
+    <i class="fa-solid fa-microscope text-5xl mb-6 text-blue-600"></i>
+    <h5 class="text-lg font-bold mb-2 uppercase">Advanced Diagnosis</h5>
+    <p class="text-sm text-gray-500 italic">Laboratory Services & Testing Specialities</p>
+</div>
+
+ <div onclick="document.getElementById('mobile-services-modal').classList.remove('hidden')" class="cursor-pointer p-8 bg-gray-50 rounded-3xl border-b-4 border-blue-600 hover:shadow-2xl hover:-translate-y-2 transition-all flex flex-col items-center text-center">
+    <i class="fa-solid fa-truck-medical text-5xl mb-6 text-blue-600"></i>
+    <h5 class="text-lg font-bold mb-2 uppercase">Mobile Medical Services</h5>
+    <p class="text-sm text-gray-500 italic">Quality Healthcare at Your Doorstep</p>
+</div>
+    </div>
+    </div>
+</section>
+
+<section id="reviews" class="py-20 bg-gray-50">
+    <div class="container mx-auto px-4">
+        
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-5xl font-black text-blue-900 uppercase tracking-tight">
+                What Our Patients Say
+            </h2>
+            <div class="h-1.5 w-24 bg-red-600 mx-auto mt-4 rounded-full"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+            
+            <div class="review-card bg-white p-8 rounded-[2.5rem] shadow-lg border-b-8 border-blue-600">
+                <div class="flex text-yellow-400 mb-5">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="text-gray-600 leading-relaxed italic mb-6">
+                    "Dr. Jameel Memorial Hospital provides world-class care. The staff is very attentive and the environment is very clean."
+                </p>
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 font-bold">M</div>
+                    <h4 class="font-bold text-blue-900">Mohamed Azhar</h4>
+                </div>
+            </div>
+
+            <div class="review-card bg-white p-8 rounded-[2.5rem] shadow-lg border-b-8 border-red-600">
+                <div class="flex text-yellow-400 mb-5">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="text-gray-600 leading-relaxed italic mb-6">
+                    "The online booking system is very efficient. I received professional consultation without any long waiting time."
+                </p>
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 bg-red-100 rounded-full flex items-center justify-center text-red-600 font-bold">F</div>
+                    <h4 class="font-bold text-blue-900">Fathima Rizna</h4>
+                </div>
+            </div>
+
+            <div class="review-card bg-white p-8 rounded-[2.5rem] shadow-lg border-b-8 border-blue-600">
+                <div class="flex text-yellow-400 mb-5">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="text-gray-600 leading-relaxed italic mb-6">
+                    "Excellent medical facilities in Kalmunai. Grateful for the 24/7 emergency service they provide to our community."
+                </p>
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 font-bold">A</div>
+                    <h4 class="font-bold text-blue-900">Abdul Hakeem</h4>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="flex flex-col md:flex-row items-center justify-center gap-6 mt-16">
+    
+    <a href="https://www.google.com/maps" target="_blank" class="inline-flex items-center gap-3 bg-blue-900 text-white px-10 py-4 rounded-full font-bold hover:bg-blue-700 transition-all shadow-xl hover:shadow-blue-200 w-full md:w-auto justify-center">
+        <i class="fab fa-google"></i> Read More Google Reviews
+    </a>
+
+    <a href="#booking" class="inline-flex items-center gap-3 bg-red-600 text-white px-10 py-4 rounded-full font-bold hover:bg-red-700 transition-all shadow-xl hover:shadow-red-200 w-full md:w-auto justify-center">
+        <i class="fas fa-calendar-check"></i> Book Our Services
+    </a>
+
+</div>
+    </div>
+</section>
+
+   <section id="booking" class="py-20 bg-gray-100">
+    <div class="container mx-auto px-4 flex flex-col lg:flex-row gap-8">
+        
+        <div class="lg:w-3/4 bg-white rounded-[2.5rem] shadow-2xl overflow-hidden">
+            <div class="bg-[#1e3a8a] p-10 text-center text-white">
+                <h2 class="text-3xl md:text-4xl font-extrabold uppercase tracking-tight">Your Health, Our Priority</h2>
+                <p class="mt-2 opacity-80 italic">Connecting you with the right specialist at the right time.</p>
+            </div>
+
+            <div class="p-8 md:p-12">
+                <h3 class="text-2xl font-bold text-gray-800 mb-8 text-center uppercase border-b pb-4">Book An Appointment</h3>
+                
+                <form id="appointmentForm" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="flex flex-col">
+                        <label class="text-xs font-bold text-blue-900 mb-2 uppercase">Specialization</label>
+                        <select id="specialization" name="specialization" onchange="updateDoctors()" class="p-4 bg-gray-50 border border-gray-200 rounded-2xl focus:ring-2 focus:ring-blue-600 outline-none transition" required>
+                            <option value="">-- Select Specialization --</option>
+                            <option value="vog">VOG (Consultant Obstetrician & Gynaecologist - மகப்பேறு மற்றும் மகளிர் நல வைத்திய நிபுணர்)</option>
+                            <option value="physician">VP (Consultant Physician - பொது வைத்திய நிபுணர்)</option>
+                            <option value="surgeon">General Surgeon - பொதுச் சத்திர சிகிச்சை வைத்திய நிபுணர்</option>
+                            <option value="paediatrician">Paediatrician - சிறுவர் வைத்திய நிபுணர்</option>
+                            <option value="radiologist">Radiologist - கதிரியக்கவியல் வைத்திய நிபுணர்</option>
+                            <option value="dermatologist">Dermatologist - தோல் வைத்திய நிபுணர்</option>
+                            <option value="orthopaedic">Orthopaedic Surgeon - எலும்பியல் சத்திர சிகிச்சை வைத்திய நிபுணர்</option>
+                            <option value="cardiologist">Cardiologist - இருதய நோய் வைத்திய நிபுணர்</option>
+                            <option value="psychiatrist_cons">Psychiatrist - உளநோய் வைத்திய நிபுணர்</option>
+                            <option value="urology">Urology Surgeon - சிறுநீரக சத்திர சிகிச்சை வைத்திய நிபுணர்</option>
+                            <option value="nephrologist">Nephrologist - சிறுநீரக வைத்திய நிபுணர்</option>
+                            <option value="respiratory">Respiratory Physician - சுவாச வைத்திய நிபுணர்</option>
+                            <option value="neuro_surgeon">Neuro Surgeon - நரம்பியல் சத்திர சிகிச்சை வைத்திய நிபுணர்</option>
+                            <option value="eye">Eye Surgeon - கண் சத்திர சிகிச்சை வைத்திய நிபுணர்</option>
+                            <option value="neurologist">Neurologist - நரம்பியல் வைத்திய நிபுணர்</option>
+                            <option value="gastro">Gastroenterologist - இரைப்பைக் குடலியல் வைத்திய நிபுணர்</option>
+                            <option value="ent">ENT Surgeon - காது, மூக்கு, தொண்டை சத்திர சிகிச்சை வைத்திய நிபுணர்</option>
+                            <option value="psychiatry">Psychiatry - மனநல வைத்தியர்</option>
+                            <option value="diabetes">Diabetes Consultant - நீரிழிவு வைத்திய நிபுணர்</option>
+                            <option value="opd">OPD - வெளிநோயாளிகள் பிரிவு</option>
+                            <option value="unani">Unani Medicine Consultant - யுனானி வைத்திய நிபுணர்</option>
+                        </select>
+                    </div>
+
+                    <div class="flex flex-col">
+                        <label class="text-xs font-bold text-blue-900 mb-2 uppercase">Doctor</label>
+                        <select id="doctor" name="doctor" class="p-4 bg-gray-50 border border-gray-200 rounded-2xl focus:ring-2 focus:ring-blue-600 outline-none transition" required>
+                            <option value="">-- Select Doctor --</option>
+                        </select>
+                    </div>
+    
+                    <div class="flex flex-col">
+                        <label class="text-xs font-bold text-blue-900 mb-2 uppercase">Hospital</label>
+                        <select name="hospital" class="p-4 bg-gray-50 border border-gray-200 rounded-2xl focus:ring-2 focus:ring-blue-600 outline-none transition" required>
+                            <option value="">-- Select Hospital --</option>
+                            <option value="JMH Kalmunai">Dr. Jameel Memorial Hospital (JMH) - Kalmunai</option>
+                            <option value="JMH Sainthamaruthu">Dr. Jameel Memorial Hospital (JMH) - Sainthamaruthu</option>
+                            <option value="MC Hospital">M.C. Hospital - Sammanthurai</option>
+                        </select>
+                    </div>
+
+                    <div class="flex flex-col">
+                        <label class="text-xs font-bold text-blue-900 mb-2 uppercase">Available Day</label>
+                        <input type="date" name="availableDay" class="p-4 bg-gray-50 border border-gray-200 rounded-2xl focus:ring-2 focus:ring-blue-600 outline-none transition" required>
+                    </div>
+
+                    <input type="text" name="patientName" placeholder="Patient Name" class="p-4 bg-gray-50 border border-gray-200 rounded-2xl outline-none focus:ring-2 focus:ring-blue-600" required>
+                    <input type="tel" name="phoneNum" placeholder="Phone Number" class="p-4 bg-gray-50 border border-gray-200 rounded-2xl outline-none focus:ring-2 focus:ring-blue-600" required>
+                    <input type="email" name="gmail" placeholder="Your Email Address" class="p-4 bg-gray-50 border border-gray-200 rounded-2xl outline-none focus:ring-2 focus:ring-blue-600 md:col-span-2" required>
+
+                    <button type="submit" class="md:col-span-2 bg-red-600 text-white p-5 rounded-2xl font-extrabold uppercase hover:bg-red-700 transition-all shadow-xl shadow-red-200 tracking-widest mt-4">
+                        Book Appointment Now ↗
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+            </div>
+        </div>
+
+    <div class="w-full flex flex-col md:flex-row items-center justify-center gap-10 py-10">
+    
+    <div class="w-full md:w-2/3">
+        <h4 class="text-blue-900 font-bold uppercase text-sm mb-4 border-l-4 border-red-500 pl-2">
+            Hospital Location
+        </h4>
+        <div class="rounded-3xl overflow-hidden shadow-2xl border-4 border-white">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.276437254552!2d81.8344738!3d6.7329707!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae53f2ba27ada27%3A0x1a161d12f36c3c12!2sDr.Jameel%20Memorial%20Hospital%20-%20Kalmunai!5e0!3m2!1sen!2slk!4v1713420000000!5m2!1sen!2slk" 
+                width="100%" 
+                height="400" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy">
+            </iframe>
+        </div>
+    </div>
+
+    <div class="flex flex-col items-center space-y-4">
+        <h4 class="text-blue-900 font-bold uppercase text-sm mb-4 border-l-4 border-red-500 pl-2">
+            Quick Contact
+        </h4>
+        
+        <div class="flex flex-col gap-4">
+            <a href="https://wa.me/94779440211" target="_blank" class="flex items-center justify-center bg-green-500 text-white w-14 h-14 rounded-full hover:scale-110 transition shadow-lg">
+                <i class="fa-brands fa-whatsapp text-2xl"></i>
+            </a>
+
+            <a href="tel:+94672229188" class="flex items-center justify-center bg-blue-600 text-white w-14 h-14 rounded-full hover:scale-110 transition shadow-lg">
+                <i class="fa-solid fa-phone-volume text-xl"></i>
+            </a>
+
+            <a href="sms:+94779440211" class="flex items-center justify-center bg-orange-500 text-white w-14 h-14 rounded-full hover:scale-110 transition shadow-lg">
+                <i class="fa-solid fa-comment-sms text-xl"></i>
+            </a>
+
+            <a href="mailto:info@jameelhospital.lk" class="flex items-center justify-center bg-gray-800 text-white w-14 h-14 rounded-full hover:scale-110 transition shadow-lg">
+                <i class="fa-solid fa-envelope text-xl"></i>
+            </a>
+        </div>
+    </div>
+
+</div>
+</section>
+ 
+  <footer class="bg-gray-900 text-white py-12 text-center">
+        <p>© 2026 Jameel Memorial Hospital. Website developed for excellence.</p>
+    </footer>
+
+   
+
+    <div id="serviceModal" class="modal" onclick="closeServiceModal(event)">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <div class="h-64 bg-gray-200 relative">
+                <img id="modalImg" src="" class="w-full h-full object-cover">
+                <button onclick="closeServiceModal(null)" class="absolute top-4 right-4 bg-black/50 text-white w-10 h-10 rounded-full text-2xl hover:bg-red-600 transition">×</button>
+            </div>
+            <div class="p-8">
+                <h3 id="modalTitle" class="text-3xl font-bold text-blue-900 mb-4"></h3>
+                <div id="modalDescription" class="text-gray-600 text-lg leading-relaxed space-y-4"></div>
+                <div class="mt-8 flex gap-4">
+                    <a href="#booking" onclick="closeServiceModal(null)" class="bg-blue-600 text-white px-6 py-3 rounded-xl font-bold flex-1 text-center">Book Service</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="reviewPopup" class="modal" onclick="closeReviewPopup(event)">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <div class="relative h-32 bg-blue-600">
+                <button onclick="closeReviewPopup(null)" class="absolute top-4 right-4 text-white hover:text-red-200 text-3xl transition">×</button>
+                <div class="absolute -bottom-12 left-1/2 -translate-x-1/2">
+                    <img id="revModalImg" src="" class="w-24 h-24 rounded-full border-4 border-white shadow-lg object-cover bg-white">
+                </div>
+            </div>
+            <div class="pt-16 p-8 text-center text-gray-800">
+                <h3 id="revModalName" class="text-2xl font-bold text-blue-900"></h3>
+                <p id="revModalTitle" class="text-blue-600 font-semibold mb-4"></p>
+                <div class="flex justify-center text-yellow-400 mb-4">
+                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                </div>
+                <p id="revModalDesc" class="text-gray-600 italic leading-relaxed mb-8"></p>
+                
+                <p class="text-xs text-gray-400 uppercase font-bold mb-4 tracking-widest">Share this review on</p>
+                <div class="flex justify-center gap-4">
+                    <a href="#" class="w-10 h-10 flex items-center justify-center bg-blue-600 text-white rounded-full hover:scale-110 transition"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="w-10 h-10 flex items-center justify-center bg-gradient-to-tr from-yellow-400 via-red-500 to-purple-600 text-white rounded-full hover:scale-110 transition"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="w-10 h-10 flex items-center justify-center bg-black text-white rounded-full hover:scale-110 transition"><i class="fab fa-tiktok"></i></a>
+                    <a href="#" class="w-10 h-10 flex items-center justify-center bg-green-600 text-white rounded-full hover:scale-110 transition"><i class="fa fa-map-marker-alt"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="cardio-modal" class="hidden fixed inset-0 z-[100] overflow-y-auto bg-black bg-opacity-70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-[40px] max-w-5xl w-full max-h-[90vh] overflow-y-auto relative shadow-2xl">
+        
+        <button onclick="document.getElementById('cardio-modal').classList.add('hidden')" class="absolute top-6 right-6 text-gray-500 hover:text-red-500 text-3xl z-50">
+            <i class="fa-solid fa-circle-xmark"></i>
+        </button>
+
+        <div class="bg-blue-900 p-10 text-white text-center">
+            <h2 class="text-3xl md:text-4xl font-bold uppercase mb-2">Cardiology & Heart Care</h2>
+            <p class="opacity-80 italic">Your Heart’s Health Is in the Best Hands</p>
+        </div>
+
+        <div class="p-8 md:p-12">
+            <h3 class="text-2xl font-bold text-blue-900 mb-8 border-l-4 border-red-500 pl-4 uppercase">Our Specialists</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+                <div class="flex items-center gap-4 p-4 border rounded-2xl bg-blue-50">
+                    <img src="assets/images/avtr.jpeg" alt="Dr. MA. NAWSHAD ALI" class="w-24 h-24 rounded-xl object-cover bg-white">
+                    <div>
+                        <h4 class="font-bold text-blue-900 uppercase">Dr. MA. NAWSHAD ALI</h4>
+                        <p class="text-[10px] text-gray-600 uppercase">Consultant Clinical & Interventional Cardiologist</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-4 p-4 border rounded-2xl bg-blue-50">
+                    <img src="assets/images/avtr.jpeg" alt="DR. S.VINOTHAN" class="w-24 h-24 rounded-xl object-cover bg-white">
+                    <div>
+                        <h4 class="font-bold text-blue-900 uppercase">DR. S.VINOTHAN</h4>
+                        <p class="text-[10px] text-gray-600 uppercase">Consultant Cardiologist & Interventional Cardiologist</p>
+                    </div>
+                </div>
+            </div>
+
+            <h3 class="text-2xl font-bold text-blue-900 mb-6 border-l-4 border-red-500 pl-4 uppercase">Our Services</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-12">
+                <div class="flex items-start gap-3 p-3 bg-gray-50 rounded-xl">
+                    <i class="fas fa-check-circle text-blue-600 mt-1"></i>
+                    <p class="text-sm">Cardiac Consultation & Risk Assessment</p>
+                </div>
+                <div class="flex items-start gap-3 p-3 bg-gray-50 rounded-xl">
+                    <i class="fas fa-check-circle text-blue-600 mt-1"></i>
+                    <p class="text-sm">Electrocardiogram (ECG)</p>
+                </div>
+                <div class="flex items-start gap-3 p-3 bg-gray-50 rounded-xl">
+                    <i class="fas fa-check-circle text-blue-600 mt-1"></i>
+                    <p class="text-sm">Treadmill Test (Exercise ECG)</p>
+                </div>
+                <div class="flex items-start gap-3 p-3 bg-gray-50 rounded-xl">
+                    <i class="fas fa-check-circle text-blue-600 mt-1"></i>
+                    <p class="text-sm">Echocardiogram (Ultrasound)</p>
+                </div>
+                <div class="flex items-start gap-3 p-3 bg-gray-50 rounded-xl">
+                    <i class="fas fa-check-circle text-blue-600 mt-1"></i>
+                    <p class="text-sm font-semibold">Heart Failure Management</p>
+                </div>
+                <div class="flex items-start gap-3 p-3 bg-gray-50 rounded-xl">
+                    <i class="fas fa-check-circle text-blue-600 mt-1"></i>
+                    <p class="text-sm font-semibold">Blood Pressure & Cholesterol Monitoring</p>
+                </div>
+                <div class="flex items-start gap-3 p-3 bg-gray-50 rounded-xl">
+                    <i class="fas fa-check-circle text-blue-600 mt-1"></i>
+                    <p class="text-sm">Post-Heart Surgery Care</p>
+                </div>
+            </div>
+
+            <div class="bg-[#ef4444] text-white p-8 rounded-[30px] flex flex-col md:flex-row items-center justify-between gap-6 shadow-lg">
+                <h4 class="text-xl font-bold uppercase text-center md:text-left leading-tight">Ready to check your heart health?</h4>
+                <a href="#booking" onclick="document.getElementById('cardio-modal').classList.add('hidden')" class="bg-white text-red-600 px-8 py-3 rounded-full font-bold uppercase text-sm hover:bg-gray-100 transition shadow-md">Book Now ↗</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="neuro-modal" class="hidden fixed inset-0 z-[100] overflow-y-auto bg-black bg-opacity-70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-[40px] max-w-5xl w-full max-h-[90vh] overflow-y-auto relative shadow-2xl">
+        
+        <button onclick="document.getElementById('neuro-modal').classList.add('hidden')" class="absolute top-6 right-6 text-gray-500 hover:text-red-500 text-3xl z-50">
+            <i class="fa-solid fa-circle-xmark"></i>
+        </button>
+
+        <div class="bg-blue-900 p-10 text-white text-center">
+            <h2 class="text-3xl md:text-4xl font-bold uppercase mb-2">Neurology & Stroke Management</h2>
+            <p class="opacity-80 italic">Expert Medical Support for Every Stage of Recovery</p>
+        </div>
+
+        <div class="p-8 md:p-12">
+            <h3 class="text-2xl font-bold text-blue-900 mb-8 border-l-4 border-red-500 pl-4 uppercase">Meet Our Doctors</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+                <div class="bg-blue-50 rounded-3xl overflow-hidden border border-blue-100 flex flex-col items-center p-6 transition hover:shadow-lg text-center">
+                    <img src="assets/images/avtr.jpeg" alt="DR. AHMED AATHIF" class="w-32 h-32 rounded-2xl object-cover mb-4 bg-white">
+                    <p class="text-blue-600 font-bold text-xs uppercase mb-1">Neurologist</p>
+                    <h4 class="text-lg font-bold text-blue-900 uppercase mb-2">DR. AHMED AATHIF</h4>
+                    <p class="text-[10px] text-gray-600 mb-4">MBBS (SL), MD [Col] Consultant Neurologist</p>
+                    <a href="#booking" onclick="document.getElementById('neuro-modal').classList.add('hidden')" class="bg-red-500 text-white px-6 py-2 rounded-xl text-xs font-bold uppercase hover:bg-red-600 transition">Book Appointment ↗</a>
+                </div>
+
+                <div class="bg-blue-50 rounded-3xl overflow-hidden border border-blue-100 flex flex-col items-center p-6 transition hover:shadow-lg text-center">
+                    <img src="assets/images/avtr.jpeg" alt="Dr. S. RAGAVAN" class="w-32 h-32 rounded-2xl object-cover mb-4 bg-white">
+                    <p class="text-blue-600 font-bold text-xs uppercase mb-1">Neuro Surgeon</p>
+                    <h4 class="text-lg font-bold text-blue-900 uppercase mb-2">Dr. S. RAGAVAN</h4>
+                    <p class="text-[10px] text-gray-600 mb-4">MBBS(SL) MD(Surgery), MRCS(UK) Consultant Neuro Surgeon</p>
+                    <a href="#booking" onclick="document.getElementById('neuro-modal').classList.add('hidden')" class="bg-red-500 text-white px-6 py-2 rounded-xl text-xs font-bold uppercase hover:bg-red-600 transition">Book Appointment ↗</a>
+                </div>
+            </div>
+
+            <h3 class="text-2xl font-bold text-blue-900 mb-6 border-l-4 border-red-500 pl-4 uppercase">Our Neurology Services</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-12">
+                <div class="p-4 bg-gray-50 rounded-xl border-l-4 border-blue-600 shadow-sm">
+                    <h5 class="font-bold text-blue-900 text-sm">Stroke Management</h5>
+                    <p class="text-xs text-gray-600 italic">Rapid assessment and treatment for recovery.</p>
+                </div>
+                <div class="p-4 bg-gray-50 rounded-xl border-l-4 border-blue-600 shadow-sm">
+                    <h5 class="font-bold text-blue-900 text-sm">Headache & Migraine</h5>
+                    <p class="text-xs text-gray-600 italic">Customized plans for chronic pain management.</p>
+                </div>
+                <div class="p-4 bg-gray-50 rounded-xl border-l-4 border-blue-600 shadow-sm">
+                    <h5 class="font-bold text-blue-900 text-sm">Epilepsy Care</h5>
+                    <p class="text-xs text-gray-600 italic">Seizure control and evaluation.</p>
+                </div>
+                <div class="p-4 bg-gray-50 rounded-xl border-l-4 border-blue-600 shadow-sm">
+                    <h5 class="font-bold text-blue-900 text-sm">Memory & Cognitive Disorders</h5>
+                    <p class="text-xs text-gray-600 italic">Support for Alzheimer's and Dementia.</p>
+                </div>
+            </div>
+
+            <h3 class="text-2xl font-bold text-blue-900 mb-6 border-l-4 border-red-500 pl-4 uppercase">Advanced Diagnosis</h3>
+            <div class="space-y-4 mb-12">
+                <div class="flex items-start gap-4 p-5 bg-blue-50 rounded-2xl">
+                    <i class="fa-solid fa-bolt text-blue-600 text-xl mt-1"></i>
+                    <div>
+                        <h5 class="font-bold text-blue-900">EEG (Electroencephalogram)</h5>
+                        <p class="text-sm text-gray-600">Measures brain's electrical activity for seizures and sleep disorders.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4 p-5 bg-blue-50 rounded-2xl">
+                    <i class="fa-solid fa-wave-square text-blue-600 text-xl mt-1"></i>
+                    <div>
+                        <h5 class="font-bold text-blue-900">EMG & NCS</h5>
+                        <p class="text-sm text-gray-600">Diagnoses muscular dystrophy and nerve damage (Peripheral Neuropathy).</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-[#1e3a8a] text-white p-8 rounded-[40px] flex flex-col md:flex-row items-center justify-between gap-6 shadow-lg">
+                <h4 class="text-xl font-bold uppercase text-center md:text-left leading-tight">Book Your Consultation Today</h4>
+                <a href="#booking" onclick="document.getElementById('neuro-modal').classList.add('hidden')" class="bg-red-500 text-white px-10 py-4 rounded-full font-bold uppercase text-sm hover:bg-red-600 transition shadow-lg">Book Appointment ↗</a>
+            </div>
+        </div>
+    </div>
+</div>
+<div id="gyna-modal" class="hidden fixed inset-0 z-[100] overflow-y-auto bg-black bg-opacity-70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-[40px] max-w-6xl w-full max-h-[90vh] overflow-y-auto relative shadow-2xl">
+        
+        <button onclick="document.getElementById('gyna-modal').classList.add('hidden')" class="absolute top-6 right-6 text-gray-500 hover:text-red-500 text-3xl z-50">
+            <i class="fa-solid fa-circle-xmark"></i>
+        </button>
+
+        <div class="bg-blue-900 p-10 text-white text-center">
+            <h2 class="text-3xl md:text-4xl font-bold uppercase mb-2">Obstetrics & Gynecology</h2>
+            <p class="opacity-80 italic">Comprehensive Care for Every Stage of Womanhood</p>
+        </div>
+
+        <div class="p-8 md:p-12">
+            <h3 class="text-2xl font-bold text-blue-900 mb-8 border-l-4 border-red-500 pl-4 uppercase">Meet Our Specialists</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+                
+                <div class="bg-blue-50 rounded-3xl p-6 border border-blue-100 flex flex-col items-center text-center transition hover:shadow-lg">
+                    <img src="assets/images/avtr.jpeg" class="w-24 h-24 rounded-2xl mb-4 bg-white object-cover">
+                    <h4 class="font-bold text-blue-900 text-sm uppercase">DR. H.M RAZEEN MOHAMED</h4>
+                    <p class="text-[9px] text-gray-600 mb-4 uppercase">MBBS, MD [Sri Lanka] MSLCOG, MRCOG [UK] Consultant Obstetrician & Gynaecologist</p>
+                    <a href="#booking" onclick="document.getElementById('gyna-modal').classList.add('hidden')" class="bg-red-500 text-white px-5 py-2 rounded-xl text-[10px] font-bold uppercase hover:bg-red-600 transition">Appointment ↗</a>
+                </div>
+
+                <div class="bg-blue-50 rounded-3xl p-6 border border-blue-100 flex flex-col items-center text-center transition hover:shadow-lg">
+                    <img src="assets/images/avtr.jpeg" class="w-24 h-24 rounded-2xl mb-4 bg-white object-cover">
+                    <h4 class="font-bold text-blue-900 text-sm uppercase">Dr. MSM. FAIZ</h4>
+                    <p class="text-[9px] text-gray-600 mb-4 uppercase">MBBS, MD. (Obs & Gye), Consultant Obstetrician & Gynaecologist</p>
+                    <a href="#booking" onclick="document.getElementById('gyna-modal').classList.add('hidden')" class="bg-red-500 text-white px-5 py-2 rounded-xl text-[10px] font-bold uppercase hover:bg-red-600 transition">Appointment ↗</a>
+                </div>
+
+                <div class="bg-blue-50 rounded-3xl p-6 border border-blue-100 flex flex-col items-center text-center transition hover:shadow-lg">
+                    <img src="assets/images/avtr.jpeg" class="w-24 h-24 rounded-2xl mb-4 bg-white object-cover">
+                    <h4 class="font-bold text-blue-900 text-sm uppercase">Dr. RAJEEV R. VITHANAGE</h4>
+                    <p class="text-[9px] text-gray-600 mb-4 uppercase">MBBS, [SL], MD. (Obs & Gyn), MSLCOG, MRCOG [UK] Consultant Obstetrician & Gynaecologist</p>
+                    <a href="#booking" onclick="document.getElementById('gyna-modal').classList.add('hidden')" class="bg-red-500 text-white px-5 py-2 rounded-xl text-[10px] font-bold uppercase hover:bg-red-600 transition">Appointment ↗</a>
+                </div>
+
+                <div class="bg-blue-50 rounded-3xl p-6 border border-blue-100 flex flex-col items-center text-center transition hover:shadow-lg">
+                    <img src="assets/images/avtr.jpeg" class="w-24 h-24 rounded-2xl mb-4 bg-white object-cover">
+                    <h4 class="font-bold text-blue-900 text-sm uppercase">Dr. LASANTHA RANSIRI</h4>
+                    <p class="text-[9px] text-gray-600 mb-4 uppercase">MBBS [Colombo], MD [Obs & Gyn] MSLCOG. - Consultant Obstetrician & Gynaecologist</p>
+                    <a href="#booking" onclick="document.getElementById('gyna-modal').classList.add('hidden')" class="bg-red-500 text-white px-5 py-2 rounded-xl text-[10px] font-bold uppercase hover:bg-red-600 transition">Appointment ↗</a>
+                </div>
+
+                <div class="bg-blue-50 rounded-3xl p-6 border border-blue-100 flex flex-col items-center text-center transition hover:shadow-lg">
+                    <img src="assets/images/avtr.jpeg" class="w-24 h-24 rounded-2xl mb-4 bg-white object-cover">
+                    <h4 class="font-bold text-blue-900 text-sm uppercase">DR. UDARA C. DAYANANDA</h4>
+                    <p class="text-[9px] text-gray-600 mb-4 uppercase">MBBS (COL) MD (Obs & Gyn)[COL] Consultant Obstetrician & Gynaecologist EVERYDAY</p>
+                    <a href="#booking" onclick="document.getElementById('gyna-modal').classList.add('hidden')" class="bg-red-500 text-white px-5 py-2 rounded-xl text-[10px] font-bold uppercase hover:bg-red-600 transition">Appointment ↗</a>
+                </div>
+
+            </div>
+
+            <h3 class="text-2xl font-bold text-blue-900 mb-6 border-l-4 border-red-500 pl-4 uppercase">Our Services</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-12">
+                <div class="flex items-start gap-3 p-4 bg-gray-50 rounded-xl border border-gray-100">
+                    <i class="fas fa-check-circle text-blue-600 mt-1"></i>
+                    <div>
+                        <p class="font-bold text-sm">Routine Gynecologic Care</p>
+                        <p class="text-[11px] text-gray-500">Pap smears, breast exams, and pelvic exams.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-3 p-4 bg-gray-50 rounded-xl border border-gray-100">
+                    <i class="fas fa-check-circle text-blue-600 mt-1"></i>
+                    <div>
+                        <p class="font-bold text-sm">Obstetric Care</p>
+                        <p class="text-[11px] text-gray-500">Prenatal care, delivery services, and postpartum care.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-3 p-4 bg-gray-50 rounded-xl border border-gray-100">
+                    <i class="fas fa-check-circle text-blue-600 mt-1"></i>
+                    <div>
+                        <p class="font-bold text-sm">Infertility Management</p>
+                        <p class="text-[11px] text-gray-500">Evaluation, testing, and treatment for couples.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-3 p-4 bg-gray-50 rounded-xl border border-gray-100">
+                    <i class="fas fa-check-circle text-blue-600 mt-1"></i>
+                    <div>
+                        <p class="font-bold text-sm">Menopause & Contraception</p>
+                        <p class="text-[11px] text-gray-500">Support for menopause symptoms and birth control.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-[#ef4444] text-white p-8 rounded-[40px] flex flex-col md:flex-row items-center justify-between gap-6 shadow-lg">
+                <div class="text-center md:text-left">
+                    <h4 class="text-xl font-bold uppercase leading-tight">Expert Care for Every Woman</h4>
+                    <p class="text-sm opacity-90">Schedule your consultation with our trusted specialists.</p>
+                </div>
+                <a href="#booking" onclick="document.getElementById('gyna-modal').classList.add('hidden')" class="bg-white text-red-600 px-10 py-4 rounded-full font-bold uppercase text-sm hover:bg-gray-100 transition shadow-lg">Book Appointment ↗</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="pedia-modal" class="hidden fixed inset-0 z-[100] overflow-y-auto bg-black bg-opacity-70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-[40px] max-w-6xl w-full max-h-[90vh] overflow-y-auto relative shadow-2xl">
+        
+        <button onclick="document.getElementById('pedia-modal').classList.add('hidden')" class="absolute top-6 right-6 text-gray-500 hover:text-red-500 text-3xl z-50">
+            <i class="fa-solid fa-circle-xmark"></i>
+        </button>
+
+        <div class="bg-blue-900 p-10 text-white text-center">
+            <h2 class="text-3xl md:text-4xl font-bold uppercase mb-2">Pediatrics & Child Health</h2>
+            <p class="opacity-80 italic">Caring for the Health and Happiness of Your Children</p>
+        </div>
+
+        <div class="p-8 md:p-12">
+            <h3 class="text-2xl font-bold text-blue-900 mb-8 border-l-4 border-red-500 pl-4 uppercase">Our Pediatricians</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mb-12">
+                
+                <div class="bg-blue-50 rounded-3xl p-5 border border-blue-100 flex flex-col items-center text-center transition hover:shadow-lg">
+                    <img src="assets/images/avtr.jpeg" class="w-20 h-20 rounded-2xl mb-3 bg-white object-cover">
+                    <h4 class="font-bold text-blue-900 text-xs uppercase mb-1">SM. ASHHAR</h4>
+                    <p class="text-[9px] text-gray-600 mb-4 h-8">MBBS (Col), DCH (Col), MD - Paediatrics (Col) Consultant Paediatrician</p>
+                    <a href="#booking" onclick="document.getElementById('pedia-modal').classList.add('hidden')" class="bg-red-500 text-white px-4 py-2 rounded-xl text-[10px] font-bold uppercase hover:bg-red-600 transition w-full">Appointment ↗</a>
+                </div>
+
+                <div class="bg-blue-50 rounded-3xl p-5 border border-blue-100 flex flex-col items-center text-center transition hover:shadow-lg">
+                    <img src="assets/images/avtr.jpeg" class="w-20 h-20 rounded-2xl mb-3 bg-white object-cover">
+                    <h4 class="font-bold text-blue-900 text-xs uppercase mb-1">Dr. V. VIJAYAKANTH</h4>
+                    <p class="text-[9px] text-gray-600 mb-4 h-8">MBBS (Col), DCH (Col), MD- Paediatrics (Col) – Consultant Paediatrician</p>
+                    <a href="#booking" onclick="document.getElementById('pedia-modal').classList.add('hidden')" class="bg-red-500 text-white px-4 py-2 rounded-xl text-[10px] font-bold uppercase hover:bg-red-600 transition w-full">Appointment ↗</a>
+                </div>
+
+                <div class="bg-blue-50 rounded-3xl p-5 border border-blue-100 flex flex-col items-center text-center transition hover:shadow-lg">
+                    <img src="assets/images/avtr.jpeg" class="w-20 h-20 rounded-2xl mb-3 bg-white object-cover">
+                    <h4 class="font-bold text-blue-900 text-xs uppercase mb-1">Dr. AC. LUCKSHANTH</h4>
+                    <p class="text-[9px] text-gray-600 mb-4 h-8">MBBS (SL) MD –Paediatric [Col] Consultant Paediatrician</p>
+                    <a href="#booking" onclick="document.getElementById('pedia-modal').classList.add('hidden')" class="bg-red-500 text-white px-4 py-2 rounded-xl text-[10px] font-bold uppercase hover:bg-red-600 transition w-full">Appointment ↗</a>
+                </div>
+
+                <div class="bg-blue-50 rounded-3xl p-5 border border-blue-100 flex flex-col items-center text-center transition hover:shadow-lg">
+                    <img src="assets/images/avtr.jpeg" class="w-20 h-20 rounded-2xl mb-3 bg-white object-cover">
+                    <h4 class="font-bold text-blue-900 text-xs uppercase mb-1">Dr. K. SIVAKANTHAN</h4>
+                    <p class="text-[9px] text-gray-600 mb-4 h-8 h-8">MBBS [SL], DCH (SL, MD [Paediatric[SL, Followship in Paediatric. [Australia] Senior Consultant Paediatrician</p>
+                    <a href="#booking" onclick="document.getElementById('pedia-modal').classList.add('hidden')" class="bg-red-500 text-white px-4 py-2 rounded-xl text-[10px] font-bold uppercase hover:bg-red-600 transition w-full">Appointment ↗</a>
+                </div>
+
+            </div>
+
+            <h3 class="text-2xl font-bold text-blue-900 mb-6 border-l-4 border-red-500 pl-4 uppercase">Our Pediatric Services</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-12">
+                <div class="flex items-start gap-3 p-4 bg-gray-50 rounded-xl border border-gray-100">
+                    <i class="fas fa-baby text-blue-600 mt-1"></i>
+                    <div>
+                        <p class="font-bold text-sm">Newborn Care</p>
+                        <p class="text-[11px] text-gray-500 italic">Expert medical attention for healthy growth from birth.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-3 p-4 bg-gray-50 rounded-xl border border-gray-100">
+                    <i class="fas fa-shield-virus text-blue-600 mt-1"></i>
+                    <div>
+                        <p class="font-bold text-sm">Immunization & Vaccination</p>
+                        <p class="text-[11px] text-gray-500 italic">Complete vaccination programs to protect against diseases.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-3 p-4 bg-gray-50 rounded-xl border border-gray-100">
+                    <i class="fas fa-chart-line text-blue-600 mt-1"></i>
+                    <div>
+                        <p class="font-bold text-sm">Growth Monitoring</p>
+                        <p class="text-[11px] text-gray-500 italic">Regular check-ups to track developmental milestones.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-3 p-4 bg-gray-50 rounded-xl border border-gray-100">
+                    <i class="fas fa-ambulance text-blue-600 mt-1"></i>
+                    <div>
+                        <p class="font-bold text-sm">Pediatric Emergency Care</p>
+                        <p class="text-[11px] text-gray-500 italic">Prompt treatment for urgent and complex medical situations.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-[#1e3a8a] text-white p-8 rounded-[40px] flex flex-col md:flex-row items-center justify-between gap-6 shadow-lg">
+                <div class="text-center md:text-left">
+                    <h4 class="text-xl font-bold uppercase leading-tight">Trust Your Child's Health with Us</h4>
+                    <p class="text-sm opacity-90">Specialized medical care for your little ones.</p>
+                </div>
+                <a href="#booking" onclick="document.getElementById('pedia-modal').classList.add('hidden')" class="bg-red-500 text-white px-10 py-4 rounded-full font-bold uppercase text-sm hover:bg-red-600 transition shadow-lg">Book Appointment ↗</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="surgery-modal" class="hidden fixed inset-0 z-[100] overflow-y-auto bg-black bg-opacity-70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-[40px] max-w-6xl w-full max-h-[90vh] overflow-y-auto relative shadow-2xl">
+        
+        <button onclick="document.getElementById('surgery-modal').classList.add('hidden')" class="absolute top-6 right-6 text-gray-500 hover:text-red-500 text-3xl z-50">
+            <i class="fa-solid fa-circle-xmark"></i>
+        </button>
+
+        <div class="bg-blue-900 p-10 text-white text-center">
+            <h2 class="text-3xl md:text-4xl font-bold uppercase mb-2">General & Laparoscopic Surgery</h2>
+            <p class="opacity-80 italic">Precision and Care in Every Procedure</p>
+        </div>
+
+        <div class="p-8 md:p-12">
+            <h3 class="text-2xl font-bold text-blue-900 mb-8 border-l-4 border-red-500 pl-4 uppercase">Meet Our Surgeons</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+                
+                <div class="bg-blue-50 rounded-3xl p-6 border border-blue-100 flex flex-col items-center text-center transition hover:shadow-lg">
+                    <img src="assets/images/avtr.jpeg" class="w-24 h-24 rounded-2xl mb-4 bg-white object-cover">
+                    <h4 class="font-bold text-blue-900 text-sm uppercase">Dr. A.W.M. SAMEEM</h4>
+                    <p class="text-[9px] text-gray-600 mb-4 h-16 uppercase">MBBS,[SL], MD (Surgery), FMAS [India], MRCS [Eng]m, Dip. in Kaperocopy surgery [France], Fellowship in Colorectal surgery [Singapore], Fellowship in Endoscopy & ERCP [India] Consultant General Surgeon</p>
+                    <a href="#booking" onclick="document.getElementById('surgery-modal').classList.add('hidden')" class="bg-red-500 text-white px-6 py-2 rounded-xl text-xs font-bold uppercase hover:bg-red-600 transition w-full">Appointment ↗</a>
+                </div>
+
+                <div class="bg-blue-50 rounded-3xl p-6 border border-blue-100 flex flex-col items-center text-center transition hover:shadow-lg">
+                    <img src="assets/images/avtr.jpeg" class="w-24 h-24 rounded-2xl mb-4 bg-white object-cover">
+                    <h4 class="font-bold text-blue-900 text-sm uppercase">Dr. S. ANTON SWARNAN</h4>
+                    <p class="text-[9px] text-gray-600 mb-4 h-16 uppercase">MBBS, MD, MRCS [EDIN], MRCS [Glasco] I,FICS [USA], FMASI Consultant General.Surgeon</p>
+                    <a href="#booking" onclick="document.getElementById('surgery-modal').classList.add('hidden')" class="bg-red-500 text-white px-6 py-2 rounded-xl text-xs font-bold uppercase hover:bg-red-600 transition w-full">Appointment ↗</a>
+                </div>
+
+                <div class="bg-blue-50 rounded-3xl p-6 border border-blue-100 flex flex-col items-center text-center transition hover:shadow-lg">
+                    <img src="assets/images/avtr.jpeg" class="w-24 h-24 rounded-2xl mb-4 bg-white object-cover">
+                    <h4 class="font-bold text-blue-900 text-sm uppercase">DR. FIRNAS</h4>
+                    <p class="text-[9px] text-gray-600 mb-4 h-16 uppercase">MBBS [SL] MD (Surgery) MRCS [UK] Consultant General Surgeon</p>
+                    <a href="#booking" onclick="document.getElementById('surgery-modal').classList.add('hidden')" class="bg-red-500 text-white px-6 py-2 rounded-xl text-xs font-bold uppercase hover:bg-red-600 transition w-full">Appointment ↗</a>
+                </div>
+
+            </div>
+
+            <h3 class="text-2xl font-bold text-blue-900 mb-6 border-l-4 border-red-500 pl-4 uppercase">Our Surgical Services</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-12 text-sm">
+                <div class="flex items-center gap-3 p-3 bg-gray-50 rounded-xl"><i class="fas fa-check-circle text-blue-600"></i> Appendectomy</div>
+                <div class="flex items-center gap-3 p-3 bg-gray-50 rounded-xl"><i class="fas fa-check-circle text-blue-600"></i> Cholecystectomy</div>
+                <div class="flex items-center gap-3 p-3 bg-gray-50 rounded-xl"><i class="fas fa-check-circle text-blue-600"></i> Hernia Repair</div>
+                <div class="flex items-center gap-3 p-3 bg-gray-50 rounded-xl"><i class="fas fa-check-circle text-blue-600"></i> Mastectomy</div>
+                <div class="flex items-center gap-3 p-3 bg-gray-50 rounded-xl"><i class="fas fa-check-circle text-blue-600"></i> Thyroidectomy</div>
+                <div class="flex items-center gap-3 p-3 bg-gray-50 rounded-xl font-bold text-blue-700"><i class="fas fa-star text-blue-600"></i> Laparoscopy (Minimally Invasive)</div>
+                <div class="flex items-center gap-3 p-3 bg-gray-50 rounded-xl"><i class="fas fa-check-circle text-blue-600"></i> Colon & Gastric Resection</div>
+                <div class="flex items-center gap-3 p-3 bg-gray-50 rounded-xl"><i class="fas fa-check-circle text-blue-600"></i> Biopsy & Wound Care</div>
+            </div>
+
+            <div class="p-6 bg-blue-50 rounded-3xl mb-12 border-dashed border-2 border-blue-200">
+                <h4 class="font-bold text-blue-900 mb-2 uppercase">Complete Surgical Support</h4>
+                <p class="text-xs text-gray-600 leading-relaxed">Our department provides a range of preoperative evaluation, anesthesia management, surgical monitoring, pain management, and postoperative rehabilitation to help you recover faster.</p>
+            </div>
+
+            <div class="bg-[#ef4444] text-white p-8 rounded-[40px] flex flex-col md:flex-row items-center justify-between gap-6 shadow-lg">
+                <h4 class="text-xl font-bold uppercase text-center md:text-left leading-tight">Consult with our Experts Today</h4>
+                <a href="#booking" onclick="document.getElementById('surgery-modal').classList.add('hidden')" class="bg-white text-red-600 px-10 py-4 rounded-full font-bold uppercase text-sm hover:bg-gray-100 transition shadow-lg">Book Now ↗</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="ortho-modal" class="hidden fixed inset-0 z-[100] overflow-y-auto bg-black bg-opacity-70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-[40px] max-w-6xl w-full max-h-[90vh] overflow-y-auto relative shadow-2xl">
+        
+        <button onclick="document.getElementById('ortho-modal').classList.add('hidden')" class="absolute top-6 right-6 text-gray-500 hover:text-red-500 text-3xl z-50">
+            <i class="fa-solid fa-circle-xmark"></i>
+        </button>
+
+        <div class="bg-blue-900 p-10 text-white text-center">
+            <h2 class="text-3xl md:text-4xl font-bold uppercase mb-2">Orthopedics & Trauma Care</h2>
+            <p class="opacity-80 italic">Advanced Solutions for Mobility and Strength</p>
+        </div>
+
+        <div class="p-8 md:p-12">
+            <h3 class="text-2xl font-bold text-blue-900 mb-8 border-l-4 border-red-500 pl-4 uppercase">Our Orthopedic Surgeons</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mb-12">
+                
+                <div class="bg-blue-50 rounded-3xl p-5 border border-blue-100 flex flex-col items-center text-center transition hover:shadow-lg">
+                    <img src="assets/images/avtr.jpeg" class="w-20 h-20 rounded-2xl mb-3 bg-white object-cover">
+                    <h4 class="font-bold text-blue-900 text-xs uppercase mb-1">Dr. R. VIMALARAJAN</h4>
+                    <p class="text-[9px] text-gray-600 mb-4 h-10">MBBS, MD ORTHO (Col) MRCP (EDIN) Consultant Ortho. Surgeon</p>
+                    <a href="#booking" onclick="document.getElementById('ortho-modal').classList.add('hidden')" class="bg-red-500 text-white px-4 py-2 rounded-xl text-[10px] font-bold uppercase hover:bg-red-600 transition w-full">Appointment ↗</a>
+                </div>
+
+                <div class="bg-blue-50 rounded-3xl p-5 border border-blue-100 flex flex-col items-center text-center transition hover:shadow-lg">
+                    <img src="assets/images/avtr.jpeg" class="w-20 h-20 rounded-2xl mb-3 bg-white object-cover">
+                    <h4 class="font-bold text-blue-900 text-xs uppercase mb-1">Dr. P. KALAVENTHAN</h4>
+                    <p class="text-[9px] text-gray-600 mb-4 h-10">MBBS (Jafna), MD [Col], Fellowship in Spinal Surgery Consultant Ortho. Surgeon</p>
+                    <a href="#booking" onclick="document.getElementById('ortho-modal').classList.add('hidden')" class="bg-red-500 text-white px-4 py-2 rounded-xl text-[10px] font-bold uppercase hover:bg-red-600 transition w-full">Appointment ↗</a>
+                </div>
+
+                <div class="bg-blue-50 rounded-3xl p-5 border border-blue-100 flex flex-col items-center text-center transition hover:shadow-lg">
+                    <img src="assets/images/avtr.jpeg" class="w-20 h-20 rounded-2xl mb-3 bg-white object-cover">
+                    <h4 class="font-bold text-blue-900 text-xs uppercase mb-1">DR. S. VARUNPRESANTH</h4>
+                    <p class="text-[9px] text-gray-600 mb-4 h-10">MBBS, MD (Orthopaedics) Consultant Ortho. Surgeon</p>
+                    <a href="#booking" onclick="document.getElementById('ortho-modal').classList.add('hidden')" class="bg-red-500 text-white px-4 py-2 rounded-xl text-[10px] font-bold uppercase hover:bg-red-600 transition w-full">Appointment ↗</a>
+                </div>
+
+                <div class="bg-blue-50 rounded-3xl p-5 border border-blue-100 flex flex-col items-center text-center transition hover:shadow-lg">
+                    <img src="assets/images/avtr.jpeg" class="w-20 h-20 rounded-2xl mb-3 bg-white object-cover">
+                    <h4 class="font-bold text-blue-900 text-xs uppercase mb-1">AHMED NIHAJ</h4>
+                    <p class="text-[9px] text-gray-600 mb-4 h-10">MBBS, MD [Orthopedic] DISCOT, FEBOT, FRCSED (Trauma & Orthopedic) Consultant Ortho. Surgeon</p>
+                    <a href="#booking" onclick="document.getElementById('ortho-modal').classList.add('hidden')" class="bg-red-500 text-white px-4 py-2 rounded-xl text-[10px] font-bold uppercase hover:bg-red-600 transition w-full">Appointment ↗</a>
+                </div>
+
+            </div>
+
+            <h3 class="text-2xl font-bold text-blue-900 mb-6 border-l-4 border-red-500 pl-4 uppercase">Our Specializations</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-12 text-sm">
+                <div class="flex items-center gap-3 p-3 bg-gray-50 rounded-xl border border-gray-100 shadow-sm"><i class="fas fa-check-circle text-blue-600"></i> Fracture Care & Trauma</div>
+                <div class="flex items-center gap-3 p-3 bg-gray-50 rounded-xl border border-gray-100 shadow-sm"><i class="fas fa-check-circle text-blue-600"></i> Joint Replacement Surgery</div>
+                <div class="flex items-center gap-3 p-3 bg-gray-50 rounded-xl border border-gray-100 shadow-sm"><i class="fas fa-check-circle text-blue-600"></i> Sports Injuries & Arthroscopy</div>
+                <div class="flex items-center gap-3 p-3 bg-gray-50 rounded-xl border border-gray-100 shadow-sm"><i class="fas fa-check-circle text-blue-600"></i> Spinal Care & Disc Problems</div>
+                <div class="flex items-center gap-3 p-3 bg-gray-50 rounded-xl border border-gray-100 shadow-sm"><i class="fas fa-check-circle text-blue-600"></i> Pediatric Orthopedics</div>
+                <div class="flex items-center gap-3 p-3 bg-gray-50 rounded-xl border border-gray-100 shadow-sm"><i class="fas fa-check-circle text-blue-600"></i> Arthritis Management</div>
+                <div class="flex items-center gap-3 p-3 bg-gray-50 rounded-xl border border-gray-100 shadow-sm"><i class="fas fa-check-circle text-blue-600"></i> Bone & Soft Tissue Tumors</div>
+                <div class="flex items-center gap-3 p-3 bg-gray-50 rounded-xl border border-gray-100 shadow-sm font-bold text-blue-700"><i class="fas fa-walking text-blue-600"></i> Rehabilitation & Physiotherapy</div>
+            </div>
+
+            <div class="bg-[#ef4444] text-white p-8 rounded-[40px] flex flex-col md:flex-row items-center justify-between gap-6 shadow-lg">
+                <div class="text-center md:text-left">
+                    <h4 class="text-xl font-bold uppercase leading-tight">Get Back to Your Active Life</h4>
+                    <p class="text-sm opacity-90">Expert orthopedic consultation and personalized recovery plans.</p>
+                </div>
+                <a href="#booking" onclick="document.getElementById('ortho-modal').classList.add('hidden')" class="bg-white text-red-600 px-10 py-4 rounded-full font-bold uppercase text-sm hover:bg-gray-100 transition shadow-lg">Book Appointment ↗</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="eye-modal" class="hidden fixed inset-0 z-[100] overflow-y-auto bg-black bg-opacity-70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-[40px] max-w-5xl w-full max-h-[90vh] overflow-y-auto relative shadow-2xl">
+        
+        <button onclick="document.getElementById('eye-modal').classList.add('hidden')" class="absolute top-6 right-6 text-gray-500 hover:text-red-500 text-3xl z-50">
+            <i class="fa-solid fa-circle-xmark"></i>
+        </button>
+
+        <div class="bg-blue-900 p-10 text-white text-center">
+            <h2 class="text-3xl md:text-4xl font-bold uppercase mb-2">Eye Care Department</h2>
+            <p class="opacity-80 italic">Trusted Care for Better Vision</p>
+        </div>
+
+        <div class="p-8 md:p-12">
+            <h3 class="text-2xl font-bold text-blue-900 mb-8 border-l-4 border-red-500 pl-4 uppercase">Our Eye Surgeon</h3>
+            <div class="flex justify-center mb-12">
+                <div class="bg-blue-50 rounded-3xl p-8 border border-blue-100 flex flex-col items-center text-center transition hover:shadow-lg max-w-md w-full">
+                    <img src="assets/images/avtr.jpeg" class="w-32 h-32 rounded-2xl mb-4 bg-white object-cover">
+                    <p class="text-blue-600 font-bold text-xs uppercase mb-1">Eye Surgeon</p>
+                    <h4 class="text-xl font-bold text-blue-900 uppercase mb-2">Dr. SIDESH HENDAVITHARANA</h4>
+                    <p class="text-xs text-gray-600 mb-6 uppercase">MBBS (SL) – MS (Opthalmo) MRCS [UK] Consultant Eye Surgeon</p>
+                    <a href="#booking" onclick="document.getElementById('eye-modal').classList.add('hidden')" class="bg-red-500 text-white px-8 py-3 rounded-2xl text-xs font-bold uppercase hover:bg-red-600 transition shadow-md">Book Appointment ↗</a>
+                </div>
+            </div>
+
+            <h3 class="text-2xl font-bold text-blue-900 mb-6 border-l-4 border-red-500 pl-4 uppercase">Our Eye Care Services</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-12 text-sm">
+                <div class="flex items-start gap-3 p-4 bg-gray-50 rounded-xl border border-gray-100">
+                    <i class="fas fa-microscope text-blue-600 mt-1"></i>
+                    <div>
+                        <p class="font-bold">Comprehensive Eye Exams</p>
+                        <p class="text-[11px] text-gray-500">Routine check-ups and Slit Lamp Examination.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-3 p-4 bg-gray-50 rounded-xl border border-gray-100">
+                    <i class="fas fa-eye text-blue-600 mt-1"></i>
+                    <div>
+                        <p class="font-bold">Cataract & Glaucoma</p>
+                        <p class="text-[11px] text-gray-500">Advanced surgery and long-term pressure management.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-3 p-4 bg-gray-50 rounded-xl border border-gray-100">
+                    <i class="fas fa-glasses text-blue-600 mt-1"></i>
+                    <div>
+                        <p class="font-bold">Refractive Errors</p>
+                        <p class="text-[11px] text-gray-500">Treatment for Myopia, Hyperopia, and Astigmatism.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-3 p-4 bg-gray-50 rounded-xl border border-gray-100">
+                    <i class="fas fa-child text-blue-600 mt-1"></i>
+                    <div>
+                        <p class="font-bold">Pediatric Eye Care</p>
+                        <p class="text-[11px] text-gray-500">Specialized care for children, including lazy eye management.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-3 p-4 bg-gray-50 rounded-xl border border-gray-100">
+                    <i class="fas fa-hospital-user text-blue-600 mt-1"></i>
+                    <div>
+                        <p class="font-bold">Diabetic Eye Care</p>
+                        <p class="text-[11px] text-gray-500">Screening and management of diabetic retinopathy.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-3 p-4 bg-gray-50 rounded-xl border border-gray-100">
+                    <i class="fas fa-first-aid text-blue-600 mt-1"></i>
+                    <div>
+                        <p class="font-bold">Emergency Eye Care</p>
+                        <p class="text-[11px] text-gray-500">Immediate care for eye injuries and infections.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-[#1e3a8a] text-white p-8 rounded-[40px] flex flex-col md:flex-row items-center justify-between gap-6 shadow-lg">
+                <div class="text-center md:text-left">
+                    <h4 class="text-xl font-bold uppercase leading-tight">Clear Vision Starts Here</h4>
+                    <p class="text-sm opacity-90">Schedule your eye examination with our specialist.</p>
+                </div>
+                <a href="#booking" onclick="document.getElementById('eye-modal').classList.add('hidden')" class="bg-red-500 text-white px-10 py-4 rounded-full font-bold uppercase text-sm hover:bg-red-600 transition shadow-lg">Book Appointment ↗</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="gastro-modal" class="hidden fixed inset-0 z-[100] overflow-y-auto bg-black bg-opacity-70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-[40px] max-w-5xl w-full max-h-[90vh] overflow-y-auto relative shadow-2xl">
+        
+        <button onclick="document.getElementById('gastro-modal').classList.add('hidden')" class="absolute top-6 right-6 text-gray-500 hover:text-red-500 text-3xl z-50">
+            <i class="fa-solid fa-circle-xmark"></i>
+        </button>
+
+        <div class="bg-blue-900 p-10 text-white text-center">
+            <h2 class="text-3xl md:text-4xl font-bold uppercase mb-2">Gastroenterology</h2>
+            <p class="opacity-80 italic">Advanced Care for Digestive and Hepatology Wellness</p>
+        </div>
+
+        <div class="p-8 md:p-12">
+            <h3 class="text-2xl font-bold text-blue-900 mb-8 border-l-4 border-red-500 pl-4 uppercase">Our Specialist</h3>
+            <div class="flex justify-center mb-12">
+                <div class="bg-blue-50 rounded-3xl p-8 border border-blue-100 flex flex-col items-center text-center transition hover:shadow-lg max-w-md w-full">
+                    <img src="assets/images/avtr.jpeg" class="w-32 h-32 rounded-2xl mb-4 bg-white object-cover">
+                    <p class="text-blue-600 font-bold text-xs uppercase mb-1">Gastroenterologist</p>
+                    <h4 class="text-xl font-bold text-blue-900 uppercase mb-2">DR. V. VIGITHARAN</h4>
+                    <p class="text-xs text-gray-600 mb-6 uppercase leading-relaxed">MBBS, MD [Medicine] [Col]<br>Consultant Gastroenterologist & Hepatologist</p>
+                    <a href="#booking" onclick="document.getElementById('gastro-modal').classList.add('hidden')" class="bg-red-500 text-white px-8 py-3 rounded-2xl text-xs font-bold uppercase hover:bg-red-600 transition shadow-md w-full">Appointment ↗</a>
+                </div>
+            </div>
+
+            <h3 class="text-2xl font-bold text-blue-900 mb-6 border-l-4 border-red-500 pl-4 uppercase">Diagnostic & Treatment Services</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12 text-sm">
+                <div class="flex items-start gap-4 p-5 bg-gray-50 rounded-2xl border border-gray-100 shadow-sm">
+                    <div class="bg-blue-600 text-white p-3 rounded-xl"><i class="fas fa-microscope"></i></div>
+                    <div>
+                        <p class="font-bold text-blue-900">Endoscopy & Colonoscopy</p>
+                        <p class="text-xs text-gray-500 leading-relaxed">For accurate visualization and diagnosis of digestive tract conditions.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4 p-5 bg-gray-50 rounded-2xl border border-gray-100 shadow-sm">
+                    <div class="bg-blue-600 text-white p-3 rounded-xl"><i class="fas fa-x-ray"></i></div>
+                    <div>
+                        <p class="font-bold text-blue-900">Ultrasound & Imaging</p>
+                        <p class="text-xs text-gray-500 leading-relaxed">Detailed assessment of abdominal organs to detect abnormalities.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4 p-5 bg-gray-50 rounded-2xl border border-gray-100 shadow-sm">
+                    <div class="bg-blue-600 text-white p-3 rounded-xl"><i class="fas fa-vial"></i></div>
+                    <div>
+                        <p class="font-bold text-blue-900">Laboratory Tests</p>
+                        <p class="text-xs text-gray-500 leading-relaxed">Comprehensive screening for liver function and pancreatic health.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4 p-5 bg-gray-50 rounded-2xl border border-gray-100 shadow-sm">
+                    <div class="bg-blue-600 text-white p-3 rounded-xl"><i class="fas fa-apple-whole"></i></div>
+                    <div>
+                        <p class="font-bold text-blue-900">Nutritional Counseling</p>
+                        <p class="text-xs text-gray-500 leading-relaxed">Expert lifestyle guidance to support long-term digestive wellness.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-[#ef4444] text-white p-8 rounded-[40px] flex flex-col md:flex-row items-center justify-between gap-6 shadow-lg">
+                <div class="text-center md:text-left">
+                    <h4 class="text-xl font-bold uppercase leading-tight">Empowering Digestive Health</h4>
+                    <p class="text-sm opacity-90">Book your consultation with our Hepatology expert today.</p>
+                </div>
+                <a href="#booking" onclick="document.getElementById('gastro-modal').classList.add('hidden')" class="bg-white text-red-600 px-10 py-4 rounded-full font-bold uppercase text-sm hover:bg-gray-100 transition shadow-lg">Book Now ↗</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="nephro-modal" class="hidden fixed inset-0 z-[100] overflow-y-auto bg-black bg-opacity-70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-[40px] max-w-6xl w-full max-h-[90vh] overflow-y-auto relative shadow-2xl">
+        
+        <button onclick="document.getElementById('nephro-modal').classList.add('hidden')" class="absolute top-6 right-6 text-gray-500 hover:text-red-500 text-3xl z-50">
+            <i class="fa-solid fa-circle-xmark"></i>
+        </button>
+
+        <div class="bg-blue-900 p-10 text-white text-center">
+            <h2 class="text-3xl md:text-4xl font-bold uppercase mb-2">Nephrology, Diabetes & Endocrinology</h2>
+            <p class="opacity-80 italic">Empowering You to Live Well Every Day</p>
+        </div>
+
+        <div class="p-8 md:p-12">
+            <h3 class="text-2xl font-bold text-blue-900 mb-8 border-l-4 border-red-500 pl-4 uppercase">Our Specialists</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mb-12">
+                
+                <div class="bg-blue-50 rounded-3xl p-5 border border-blue-100 flex flex-col items-center text-center transition hover:shadow-lg">
+                    <img src="assets/images/avtr.jpeg" class="w-20 h-20 rounded-2xl mb-3 bg-white object-cover">
+                    <h4 class="font-bold text-blue-900 text-xs uppercase mb-1">Dr. SBAM. MUJAHITH</h4>
+                    <p class="text-[9px] text-gray-600 mb-4 h-12 uppercase">MBBS [SL] MD [Nephrology] MRCP [UK], MRCP [LON] ESENeph Consultant Nephrologist</p>
+                    <a href="#booking" onclick="document.getElementById('nephro-modal').classList.add('hidden')" class="bg-red-500 text-white px-4 py-2 rounded-xl text-[10px] font-bold uppercase hover:bg-red-600 transition w-full">Appointment ↗</a>
+                </div>
+
+                <div class="bg-blue-50 rounded-3xl p-5 border border-blue-100 flex flex-col items-center text-center transition hover:shadow-lg">
+                    <img src="assets/images/avtr.jpeg" class="w-20 h-20 rounded-2xl mb-3 bg-white object-cover">
+                    <h4 class="font-bold text-blue-900 text-xs uppercase mb-1">Dr. NAYOMI WADDUWAGE</h4>
+                    <p class="text-[9px] text-gray-600 mb-4 h-12 uppercase">MBBS [SL], MD Nephrology (Col) Consultant Nephrologist</p>
+                    <a href="#booking" onclick="document.getElementById('nephro-modal').classList.add('hidden')" class="bg-red-500 text-white px-4 py-2 rounded-xl text-[10px] font-bold uppercase hover:bg-red-600 transition w-full">Appointment ↗</a>
+                </div>
+
+                <div class="bg-blue-50 rounded-3xl p-5 border border-blue-100 flex flex-col items-center text-center transition hover:shadow-lg">
+                    <img src="assets/images/avtr.jpeg" class="w-20 h-20 rounded-2xl mb-3 bg-white object-cover">
+                    <h4 class="font-bold text-blue-900 text-xs uppercase mb-1">Dr. M. N. M YUSUF</h4>
+                    <p class="text-[9px] text-gray-600 mb-4 h-12 uppercase">MBBS (Col), MD [SL], MRCP (UK), MRCP in Diabetes & Endocrine Consultant Physician</p>
+                    <a href="#booking" onclick="document.getElementById('nephro-modal').classList.add('hidden')" class="bg-red-500 text-white px-4 py-2 rounded-xl text-[10px] font-bold uppercase hover:bg-red-600 transition w-full">Appointment ↗</a>
+                </div>
+
+                <div class="bg-blue-50 rounded-3xl p-5 border border-blue-100 flex flex-col items-center text-center transition hover:shadow-lg">
+                    <img src="assets/images/avtr.jpeg" class="w-20 h-20 rounded-2xl mb-3 bg-white object-cover">
+                    <h4 class="font-bold text-blue-900 text-xs uppercase mb-1">Dr. MMM AJMIL</h4>
+                    <p class="text-[9px] text-gray-600 mb-4 h-12 uppercase">MBBS[SL], DEM (Col) Fellowship (Diabetes)</p>
+                    <a href="#booking" onclick="document.getElementById('nephro-modal').classList.add('hidden')" class="bg-red-500 text-white px-4 py-2 rounded-xl text-[10px] font-bold uppercase hover:bg-red-600 transition w-full">Appointment ↗</a>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold text-blue-900 mb-4 border-l-4 border-red-500 pl-3 uppercase">Diabetes & Endocrine Care</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-center gap-3 bg-gray-50 p-3 rounded-xl"><i class="fas fa-check-circle text-blue-600"></i> Blood sugar monitoring & Insulin therapy</li>
+                        <li class="flex items-center gap-3 bg-gray-50 p-3 rounded-xl"><i class="fas fa-check-circle text-blue-600"></i> Complication management (Neuropathy, Foot care)</li>
+                        <li class="flex items-center gap-3 bg-gray-50 p-3 rounded-xl"><i class="fas fa-check-circle text-blue-600"></i> Lifestyle & Nutritional counseling</li>
+                        <li class="flex items-center gap-3 bg-gray-50 p-3 rounded-xl"><i class="fas fa-check-circle text-blue-600"></i> Thyroid & Hormonal health management</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold text-blue-900 mb-4 border-l-4 border-red-500 pl-3 uppercase">Kidney & Renal Care</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-center gap-3 bg-gray-50 p-3 rounded-xl"><i class="fas fa-check-circle text-blue-600"></i> Chronic Kidney Disease (CKD) Management</li>
+                        <li class="flex items-center gap-3 bg-gray-50 p-3 rounded-xl"><i class="fas fa-check-circle text-blue-600"></i> Dialysis services (Hemodialysis)</li>
+                        <li class="flex items-center gap-3 bg-gray-50 p-3 rounded-xl"><i class="fas fa-check-circle text-blue-600"></i> Kidney stone prevention & treatment</li>
+                        <li class="flex items-center gap-3 bg-gray-50 p-3 rounded-xl"><i class="fas fa-check-circle text-blue-600"></i> Hypertension & Electrolyte treatment</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mt-12 bg-[#ef4444] text-white p-8 rounded-[40px] flex flex-col md:flex-row items-center justify-between gap-6 shadow-lg">
+                <h4 class="text-xl font-bold uppercase text-center md:text-left leading-tight">Expert Management for Your Chronic Health</h4>
+                <a href="#booking" onclick="document.getElementById('nephro-modal').classList.add('hidden')" class="bg-white text-red-600 px-10 py-4 rounded-full font-bold uppercase text-sm hover:bg-gray-100 transition shadow-lg">Book Now ↗</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="derma-modal" class="hidden fixed inset-0 z-[100] overflow-y-auto bg-black bg-opacity-70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-[40px] max-w-5xl w-full max-h-[90vh] overflow-y-auto relative shadow-2xl">
+        
+        <button onclick="document.getElementById('derma-modal').classList.add('hidden')" class="absolute top-6 right-6 text-gray-500 hover:text-red-500 text-3xl z-50">
+            <i class="fa-solid fa-circle-xmark"></i>
+        </button>
+
+        <div class="bg-blue-900 p-10 text-white text-center">
+            <h2 class="text-3xl md:text-4xl font-bold uppercase mb-2">Dermatology & Skin Care</h2>
+            <p class="opacity-80 italic">Advanced Solutions for Skin, Hair, and Nails</p>
+        </div>
+
+        <div class="p-8 md:p-12">
+            <h3 class="text-2xl font-bold text-blue-900 mb-8 border-l-4 border-red-500 pl-4 uppercase">Our Specialist</h3>
+            <div class="flex justify-center mb-12">
+                <div class="bg-blue-50 rounded-3xl p-8 border border-blue-100 flex flex-col items-center text-center transition hover:shadow-lg max-w-md w-full">
+                    <img src="assets/images/avtr.jpeg" class="w-32 h-32 rounded-2xl mb-4 bg-white object-cover">
+                    <p class="text-blue-600 font-bold text-xs uppercase mb-1">Dermatologist</p>
+                    <h4 class="text-xl font-bold text-blue-900 uppercase mb-2">Dr. IL. MAHIL</h4>
+                    <p class="text-xs text-gray-600 mb-6 uppercase leading-relaxed font-semibold">
+                        MBBS [SL], DTCD [Col] MD [Dermatology] (UK) <br>
+                        Dip. in COSMETOLOGY, Dip. in TRICHOLOGY <br>
+                        Consultant Dermatologist
+                    </p>
+                    <a href="#booking" onclick="document.getElementById('derma-modal').classList.add('hidden')" class="bg-red-500 text-white px-8 py-3 rounded-2xl text-xs font-bold uppercase hover:bg-red-600 transition shadow-md w-full">Appointment ↗</a>
+                </div>
+            </div>
+
+            <h3 class="text-2xl font-bold text-blue-900 mb-6 border-l-4 border-red-500 pl-4 uppercase">Our Services</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12 text-sm">
+                <div class="p-5 bg-gray-50 rounded-2xl border border-gray-100 hover:bg-blue-50 transition">
+                    <i class="fas fa-microscope text-blue-600 mb-3 text-xl"></i>
+                    <p class="font-bold text-blue-900">Skin Disease Treatment</p>
+                    <p class="text-[11px] text-gray-500">Management of eczema, psoriasis, rosacea, and fungal infections.</p>
+                </div>
+                <div class="p-5 bg-gray-50 rounded-2xl border border-gray-100 hover:bg-blue-50 transition">
+                    <i class="fas fa-sparkles text-blue-600 mb-3 text-xl"></i>
+                    <p class="font-bold text-blue-900">Acne & Scar Management</p>
+                    <p class="text-[11px] text-gray-500">Personalized plans to reduce acne and improve skin texture.</p>
+                </div>
+                <div class="p-5 bg-gray-50 rounded-2xl border border-gray-100 hover:bg-blue-50 transition">
+                    <i class="fas fa-user-tie text-blue-600 mb-3 text-xl"></i>
+                    <p class="font-bold text-blue-900">Hair & Scalp Disorders</p>
+                    <p class="text-[11px] text-gray-500">Care for hair loss (Trichology), dandruff, and scalp infections.</p>
+                </div>
+                <div class="p-5 bg-gray-50 rounded-2xl border border-gray-100 hover:bg-blue-50 transition">
+                    <i class="fas fa-adjust text-blue-600 mb-3 text-xl"></i>
+                    <p class="font-bold text-blue-900">Pigmentation Disorders</p>
+                    <p class="text-[11px] text-gray-500">Treatment for melasma, hyperpigmentation, and uneven skin tone.</p>
+                </div>
+                <div class="p-5 bg-gray-50 rounded-2xl border border-gray-100 hover:bg-blue-50 transition">
+                    <i class="fas fa-search-plus text-blue-600 mb-3 text-xl"></i>
+                    <p class="font-bold text-blue-900">Skin Cancer Screening</p>
+                    <p class="text-[11px] text-gray-500">Early detection of skin cancer and precancerous lesions.</p>
+                </div>
+                <div class="p-5 bg-gray-50 rounded-2xl border border-gray-100 hover:bg-blue-50 transition">
+                    <i class="fas fa-hand-dots text-blue-600 mb-3 text-xl"></i>
+                    <p class="font-bold text-blue-900">Nail Disorders</p>
+                    <p class="text-[11px] text-gray-500">Diagnosis for fungal infections, brittle nails, and nail health.</p>
+                </div>
+            </div>
+
+            <div class="bg-[#ef4444] text-white p-8 rounded-[40px] flex flex-col md:flex-row items-center justify-between gap-6 shadow-lg">
+                <div class="text-center md:text-left">
+                    <h4 class="text-xl font-bold uppercase leading-tight">Expert Skin & Aesthetic Care</h4>
+                    <p class="text-sm opacity-90">Schedule your consultation for glowing skin and healthy hair.</p>
+                </div>
+                <a href="#booking" onclick="document.getElementById('derma-modal').classList.add('hidden')" class="bg-white text-red-600 px-10 py-4 rounded-full font-bold uppercase text-sm hover:bg-gray-100 transition shadow-lg">Book Appointment ↗</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="ent-modal" class="hidden fixed inset-0 z-[100] overflow-y-auto bg-black bg-opacity-70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-[40px] max-w-6xl w-full max-h-[90vh] overflow-y-auto relative shadow-2xl">
+        
+        <button onclick="document.getElementById('ent-modal').classList.add('hidden')" class="absolute top-6 right-6 text-gray-500 hover:text-red-500 text-3xl z-50">
+            <i class="fa-solid fa-circle-xmark"></i>
+        </button>
+
+        <div class="bg-blue-900 p-10 text-white text-center">
+            <h2 class="text-3xl md:text-4xl font-bold uppercase mb-2">ENT (Ear, Nose & Throat) Care</h2>
+            <p class="opacity-80 italic">Specialized ENT Surgical Services & Advanced Facilities</p>
+        </div>
+
+        <div class="p-8 md:p-12">
+            <h3 class="text-2xl font-bold text-blue-900 mb-8 border-l-4 border-red-500 pl-4 uppercase">Advanced Facilities & Technology</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+                <div class="bg-blue-50 p-6 rounded-3xl border border-blue-100 text-center">
+                    <i class="fas fa-microscope text-blue-600 text-2xl mb-3"></i>
+                    <p class="text-xs font-bold text-blue-900 uppercase">Endoscopic Equipment</p>
+                    <p class="text-[10px] text-gray-500 mt-2">Precision treatment and accurate diagnosis.</p>
+                </div>
+                <div class="bg-blue-50 p-6 rounded-3xl border border-blue-100 text-center">
+                    <i class="fas fa-wave-square text-blue-600 text-2xl mb-3"></i>
+                    <p class="text-xs font-bold text-blue-900 uppercase">Hearing & Balance Units</p>
+                    <p class="text-[10px] text-gray-500 mt-2">Complete ear and audiology assessments.</p>
+                </div>
+                <div class="bg-blue-50 p-6 rounded-3xl border border-blue-100 text-center">
+                    <i class="fas fa-bed-pulse text-blue-600 text-2xl mb-3"></i>
+                    <p class="text-xs font-bold text-blue-900 uppercase">Modern Operating Theatres</p>
+                    <p class="text-[10px] text-gray-500 mt-2">Equipped for complex ENT surgeries.</p>
+                </div>
+                <div class="bg-blue-50 p-6 rounded-3xl border border-blue-100 text-center">
+                    <i class="fas fa-vial-virus text-blue-600 text-2xl mb-3"></i>
+                    <p class="text-xs font-bold text-blue-900 uppercase">Allergy Management</p>
+                    <p class="text-[10px] text-gray-500 mt-2">Testing for chronic nasal and throat issues.</p>
+                </div>
+            </div>
+
+            <h3 class="text-2xl font-bold text-blue-900 mb-6 border-l-4 border-red-500 pl-4 uppercase">Our ENT Services</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-12">
+                <div class="flex items-start gap-4 p-4 bg-gray-50 rounded-2xl border border-gray-100">
+                    <div class="text-blue-600 mt-1"><i class="fas fa-ear-deaf text-xl"></i></div>
+                    <div>
+                        <p class="font-bold text-blue-900">Ear Care & Audiology</p>
+                        <p class="text-xs text-gray-500">Infections, hearing loss, tinnitus, and hearing assessments.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4 p-4 bg-gray-50 rounded-2xl border border-gray-100">
+                    <div class="text-blue-600 mt-1"><i class="fas fa-nose text-xl"></i></div>
+                    <div>
+                        <p class="font-bold text-blue-900">Nose & Sinus Care</p>
+                        <p class="text-xs text-gray-500">Sinusitis, nasal blockages, allergies, and Endoscopic Sinus Surgery.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4 p-4 bg-gray-50 rounded-2xl border border-gray-100">
+                    <div class="text-blue-600 mt-1"><i class="fas fa-comment-medical text-xl"></i></div>
+                    <div>
+                        <p class="font-bold text-blue-900">Throat & Voice Disorders</p>
+                        <p class="text-xs text-gray-500">Tonsillitis, sore throat, swallowing difficulties, and voice issues.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4 p-4 bg-gray-50 rounded-2xl border border-gray-100">
+                    <div class="text-blue-600 mt-1"><i class="fas fa-user-doctor text-xl"></i></div>
+                    <div>
+                        <p class="font-bold text-blue-900">Head, Neck & Pediatric ENT</p>
+                        <p class="text-xs text-gray-500">Diagnosis of tumors, cysts, and specialized care for children.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-[#ef4444] text-white p-8 rounded-[40px] flex flex-col md:flex-row items-center justify-between gap-6 shadow-lg">
+                <div class="text-center md:text-left">
+                    <h4 class="text-xl font-bold uppercase leading-tight">Advanced ENT Solutions</h4>
+                    <p class="text-sm opacity-90">Book an appointment for comprehensive ENT diagnosis and surgery.</p>
+                </div>
+                <a href="#booking" onclick="document.getElementById('ent-modal').classList.add('hidden')" class="bg-white text-red-600 px-10 py-4 rounded-full font-bold uppercase text-sm hover:bg-gray-100 transition shadow-lg">Book Appointment ↗</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="physio-modal" class="hidden fixed inset-0 z-[100] overflow-y-auto bg-black bg-opacity-70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-[40px] max-w-6xl w-full max-h-[90vh] overflow-y-auto relative shadow-2xl">
+        
+        <button onclick="document.getElementById('physio-modal').classList.add('hidden')" class="absolute top-6 right-6 text-gray-500 hover:text-red-500 text-3xl z-50">
+            <i class="fa-solid fa-circle-xmark"></i>
+        </button>
+
+        <div class="bg-blue-900 p-10 text-white text-center">
+            <h2 class="text-3xl md:text-4xl font-bold uppercase mb-2">Physiotherapy & Rehabilitation</h2>
+            <p class="opacity-80 italic">Personalized Recovery Plans to Restore Strength and Flexibility</p>
+        </div>
+
+        <div class="p-8 md:p-12">
+            <h3 class="text-2xl font-bold text-blue-900 mb-8 border-l-4 border-red-500 pl-4 uppercase">Our Rehabilitation Services</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+                
+                <div class="p-6 bg-blue-50 rounded-3xl border border-blue-100 flex flex-col gap-3">
+                    <i class="fas fa-bed-pulse text-blue-600 text-2xl"></i>
+                    <p class="font-bold text-blue-900 uppercase text-sm">Post-Surgical Rehab</p>
+                    <p class="text-[11px] text-gray-600">Aid recovery after orthopedic, neurological, or cardiac surgeries.</p>
+                </div>
+
+                <div class="p-6 bg-blue-50 rounded-3xl border border-blue-100 flex flex-col gap-3">
+                    <i class="fas fa-hand-holding-medical text-blue-600 text-2xl"></i>
+                    <p class="font-bold text-blue-900 uppercase text-sm">Pain Management</p>
+                    <p class="text-[11px] text-gray-600">Non-invasive relief for chronic back, neck, and joint discomfort.</p>
+                </div>
+
+                <div class="p-6 bg-blue-50 rounded-3xl border border-blue-100 flex flex-col gap-3">
+                    <i class="fas fa-running text-blue-600 text-2xl"></i>
+                    <p class="font-bold text-blue-900 uppercase text-sm">Sports Injury</p>
+                    <p class="text-[11px] text-gray-600">Safe recovery plans for athletes to return to peak performance.</p>
+                </div>
+
+                <div class="p-6 bg-gray-50 rounded-3xl border border-gray-100 flex flex-col gap-3">
+                    <i class="fas fa-brain text-blue-600 text-2xl"></i>
+                    <p class="font-bold text-blue-900 uppercase text-sm">Neurological Rehab</p>
+                    <p class="text-[11px] text-gray-600">Therapies for Stroke, Parkinson’s, and Spinal Cord injuries.</p>
+                </div>
+
+                <div class="p-6 bg-gray-50 rounded-3xl border border-gray-100 flex flex-col gap-3">
+                    <i class="fas fa-bone text-blue-600 text-2xl"></i>
+                    <p class="font-bold text-blue-900 uppercase text-sm">Orthopedic Rehab</p>
+                    <p class="text-[11px] text-gray-600">Focused care for fractures, arthritis, and joint replacements.</p>
+                </div>
+
+                <div class="p-6 bg-gray-50 rounded-3xl border border-gray-100 flex flex-col gap-3">
+                    <i class="fas fa-child-reaching text-blue-600 text-2xl"></i>
+                    <p class="font-bold text-blue-900 uppercase text-sm">Pediatric Physio</p>
+                    <p class="text-[11px] text-gray-600">Support for children with developmental delays or injuries.</p>
+                </div>
+
+                <div class="p-6 bg-gray-50 rounded-3xl border border-gray-100 flex flex-col gap-3">
+                    <i class="fas fa-cane text-blue-600 text-2xl"></i>
+                    <p class="font-bold text-blue-900 uppercase text-sm">Geriatric Rehab</p>
+                    <p class="text-[11px] text-gray-600">Improving mobility and balance for elderly independence.</p>
+                </div>
+
+                <div class="p-6 bg-gray-50 rounded-3xl border border-gray-100 flex flex-col gap-3">
+                    <i class="fas fa-heart-pulse text-blue-600 text-2xl"></i>
+                    <p class="font-bold text-blue-900 uppercase text-sm">Cardio-Pulmonary</p>
+                    <p class="text-[11px] text-gray-600">Breathing programs for heart and lung conditions.</p>
+                </div>
+
+                <div class="p-6 bg-gray-50 rounded-3xl border border-gray-100 flex flex-col gap-3">
+                    <i class="fas fa-person-pregnant text-blue-600 text-2xl"></i>
+                    <p class="font-bold text-blue-900 uppercase text-sm">Women’s Health</p>
+                    <p class="text-[11px] text-gray-600">Postnatal care and managing post-pregnancy concerns.</p>
+                </div>
+            </div>
+
+            <div class="bg-[#ef4444] text-white p-8 rounded-[40px] flex flex-col md:flex-row items-center justify-between gap-6 shadow-lg">
+                <div class="text-center md:text-left">
+                    <h4 class="text-xl font-bold uppercase leading-tight">Start Your Recovery Journey</h4>
+                    <p class="text-sm opacity-90">Expert physiotherapy to help you move without pain.</p>
+                </div>
+                <a href="#booking" onclick="document.getElementById('physio-modal').classList.add('hidden')" class="bg-white text-red-600 px-10 py-4 rounded-full font-bold uppercase text-sm hover:bg-gray-100 transition shadow-lg">Book Appointment ↗</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="micu-modal" class="hidden fixed inset-0 z-[100] overflow-y-auto bg-black bg-opacity-70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-[40px] max-w-5xl w-full max-h-[90vh] overflow-y-auto relative shadow-2xl">
+        
+        <button onclick="document.getElementById('micu-modal').classList.add('hidden')" class="absolute top-6 right-6 text-gray-500 hover:text-red-500 text-3xl z-50">
+            <i class="fa-solid fa-circle-xmark"></i>
+        </button>
+
+        <div class="bg-blue-900 p-10 text-white text-center">
+            <h2 class="text-3xl md:text-4xl font-bold uppercase mb-2">Medical Intensive Care (MICU)</h2>
+            <p class="opacity-80 italic">24/7 Specialized Care for Patients Requiring Close Monitoring</p>
+        </div>
+
+        <div class="p-8 md:p-12">
+            <div class="mb-12 text-center max-w-3xl mx-auto">
+                <h3 class="text-2xl font-bold text-blue-900 mb-4 uppercase">Advanced Critical Care</h3>
+                <p class="text-sm text-gray-600 leading-relaxed">
+                    Our MICU is equipped with state-of-the-art facilities and staffed by a dedicated team of intensivists, nurses, and allied health professionals. We provide a full spectrum of intensive care services to manage life-threatening conditions.
+                </p>
+            </div>
+
+            <h3 class="text-xl font-bold text-blue-900 mb-6 border-l-4 border-red-500 pl-4 uppercase">Our MICU Services</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
+                
+                <div class="flex items-start gap-4 p-5 bg-gray-50 rounded-2xl border border-gray-100 hover:shadow-md transition">
+                    <div class="bg-blue-600 text-white p-3 rounded-xl shadow-lg"><i class="fas fa-lungs"></i></div>
+                    <div>
+                        <p class="font-bold text-blue-900 uppercase text-xs">Advanced Respiratory Support</p>
+                        <p class="text-[11px] text-gray-500 mt-1">Mechanical ventilation and specialized respiratory therapies for lung-related critical illnesses.</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start gap-4 p-5 bg-gray-50 rounded-2xl border border-gray-100 hover:shadow-md transition">
+                    <div class="bg-blue-600 text-white p-3 rounded-xl shadow-lg"><i class="fas fa-heart-pulse"></i></div>
+                    <div>
+                        <p class="font-bold text-blue-900 uppercase text-xs">Hemodynamic Monitoring</p>
+                        <p class="text-[11px] text-gray-500 mt-1">Continuous tracking of vital signs and heart function to manage critical cardiac conditions.</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start gap-4 p-5 bg-gray-50 rounded-2xl border border-gray-100 hover:shadow-md transition">
+                    <div class="bg-blue-600 text-white p-3 rounded-xl shadow-lg"><i class="fas fa-apple-whole"></i></div>
+                    <div>
+                        <p class="font-bold text-blue-900 uppercase text-xs">Nutritional Support</p>
+                        <p class="text-[11px] text-gray-500 mt-1">Customized dietary and IV nutrition plans to meet the recovery needs of critically ill patients.</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start gap-4 p-5 bg-gray-50 rounded-2xl border border-gray-100 hover:shadow-md transition">
+                    <div class="bg-blue-600 text-white p-3 rounded-xl shadow-lg"><i class="fas fa-kidney"></i></div>
+                    <div>
+                        <p class="font-bold text-blue-900 uppercase text-xs">Renal & Metabolic Support</p>
+                        <p class="text-[11px] text-gray-500 mt-1">Specialized care for kidney failure and complex metabolic complications during critical care.</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start gap-4 p-5 bg-gray-50 rounded-2xl border border-gray-100 hover:shadow-md transition">
+                    <div class="bg-blue-600 text-white p-3 rounded-xl shadow-lg"><i class="fas fa-shield-virus"></i></div>
+                    <div>
+                        <p class="font-bold text-blue-900 uppercase text-xs">Infection Management</p>
+                        <p class="text-[11px] text-gray-500 mt-1">Comprehensive protocols to control, prevent, and treat severe hospital-acquired or community infections.</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start gap-4 p-5 bg-gray-50 rounded-2xl border border-gray-100 hover:shadow-md transition">
+                    <div class="bg-blue-600 text-white p-3 rounded-xl shadow-lg"><i class="fas fa-user-nurse"></i></div>
+                    <div>
+                        <p class="font-bold text-blue-900 uppercase text-xs">24/7 Dedicated Staffing</p>
+                        <p class="text-[11px] text-gray-500 mt-1">Constant bedside monitoring by specialized ICU nurses and on-call intensivists.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="bg-[#1e3a8a] text-white p-8 rounded-[40px] flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
+                <div class="text-center md:text-left">
+                    <h4 class="text-xl font-bold uppercase leading-tight italic">Emergency & Critical Response</h4>
+                    <p class="text-sm opacity-90">Our team is ready to provide life-saving care at any moment.</p>
+                </div>
+                <div class="flex gap-4">
+                  <a href="javascript:void(0)" 
+       onclick="document.getElementById('micu-modal').classList.add('hidden'); 
+                setTimeout(() => { 
+                    const section = document.getElementById('booking');
+                    if(section) {
+                        section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    }
+                }, 100);" 
+       class="bg-white text-blue-900 px-10 py-4 rounded-full font-bold uppercase text-sm hover:bg-gray-100 transition shadow-lg">
+       Book Appointment ↗
+    </a>
+            </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="lab-modal" class="hidden fixed inset-0 z-[100] overflow-y-auto bg-black bg-opacity-70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-[40px] max-w-6xl w-full max-h-[90vh] overflow-y-auto relative shadow-2xl">
+        
+        <button onclick="document.getElementById('lab-modal').classList.add('hidden')" class="absolute top-6 right-6 text-gray-500 hover:text-red-500 text-3xl z-50">
+            <i class="fa-solid fa-circle-xmark"></i>
+        </button>
+
+        <div class="bg-blue-900 p-10 text-white text-center">
+            <h2 class="text-3xl md:text-4xl font-bold uppercase mb-2">Advanced Diagnosis & Laboratory Services</h2>
+            <p class="opacity-80 italic font-medium">Your Health in the Hands of Trusted Professionals</p>
+        </div>
+
+        <div class="p-8 md:p-12">
+            <h3 class="text-2xl font-bold text-blue-900 mb-8 border-l-4 border-red-500 pl-4 uppercase">Our Testing Specialities</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-4 mb-12">
+                <div class="p-4 bg-blue-50 rounded-2xl border border-blue-100 text-center font-bold text-blue-900 text-xs uppercase hover:bg-blue-600 hover:text-white transition">Allergens</div>
+                <div class="p-4 bg-blue-50 rounded-2xl border border-blue-100 text-center font-bold text-blue-900 text-xs uppercase hover:bg-blue-600 hover:text-white transition">Cardiology</div>
+                <div class="p-4 bg-blue-50 rounded-2xl border border-blue-100 text-center font-bold text-blue-900 text-xs uppercase hover:bg-blue-600 hover:text-white transition">Drug Testing</div>
+                <div class="p-4 bg-blue-50 rounded-2xl border border-blue-100 text-center font-bold text-blue-900 text-xs uppercase hover:bg-blue-600 hover:text-white transition">Fertility</div>
+                <div class="p-4 bg-blue-50 rounded-2xl border border-blue-100 text-center font-bold text-blue-900 text-xs uppercase hover:bg-blue-600 hover:text-white transition">Endocrinology</div>
+                <div class="p-4 bg-blue-50 rounded-2xl border border-blue-100 text-center font-bold text-blue-900 text-xs uppercase hover:bg-blue-600 hover:text-white transition">Therapeutics</div>
+                <div class="p-4 bg-blue-50 rounded-2xl border border-blue-100 text-center font-bold text-blue-900 text-xs uppercase hover:bg-blue-600 hover:text-white transition">Gastroenterology</div>
+                <div class="p-4 bg-blue-50 rounded-2xl border border-blue-100 text-center font-bold text-blue-900 text-xs uppercase hover:bg-blue-600 hover:text-white transition">Oncology</div>
+                <div class="p-4 bg-blue-50 rounded-2xl border border-blue-100 text-center font-bold text-blue-900 text-xs uppercase hover:bg-blue-600 hover:text-white transition">Hematology</div>
+                <div class="p-4 bg-blue-50 rounded-2xl border border-blue-100 text-center font-bold text-blue-900 text-xs uppercase hover:bg-blue-600 hover:text-white transition">Newborn Screening</div>
+                <div class="p-4 bg-blue-50 rounded-2xl border border-blue-100 text-center font-bold text-blue-900 text-xs uppercase hover:bg-blue-600 hover:text-white transition">Pathology</div>
+                <div class="p-4 bg-blue-50 rounded-2xl border border-blue-100 text-center font-bold text-blue-900 text-xs uppercase hover:bg-blue-600 hover:text-white transition">Prenatal</div>
+                <div class="p-4 bg-blue-50 rounded-2xl border border-blue-100 text-center font-bold text-blue-900 text-xs uppercase hover:bg-blue-600 hover:text-white transition">Renal</div>
+                <div class="p-4 bg-blue-50 rounded-2xl border border-blue-100 text-center font-bold text-blue-900 text-xs uppercase hover:bg-blue-600 hover:text-white transition">Genetic Testing</div>
+            </div>
+
+            <h3 class="text-2xl font-bold text-blue-900 mb-6 border-l-4 border-red-500 pl-4 uppercase">JMH Laboratory Network</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12 text-sm">
+                <div class="p-6 bg-gray-50 rounded-3xl border border-gray-100 flex items-center gap-4">
+                    <i class="fas fa-hospital text-blue-600 text-xl"></i>
+                    <div>
+                        <p class="font-bold text-blue-900">Dr. Jameel Memorial Hospital</p>
+                        <p class="text-[11px] text-gray-500 uppercase font-semibold">Kalmunai</p>
+                    </div>
+                </div>
+                <div class="p-6 bg-gray-50 rounded-3xl border border-gray-100 flex items-center gap-4">
+                    <i class="fas fa-clinic-medical text-blue-600 text-xl"></i>
+                    <div>
+                        <p class="font-bold text-blue-900">JMH Diagnostics & Specialists</p>
+                        <p class="text-[11px] text-gray-500 uppercase font-semibold">Sainthamaruthu</p>
+                    </div>
+                </div>
+                <div class="p-6 bg-gray-50 rounded-3xl border border-gray-100 flex items-center gap-4">
+                    <i class="fas fa-building-medical text-blue-600 text-xl"></i>
+                    <div>
+                        <p class="font-bold text-blue-900">M.C. Hospital</p>
+                        <p class="text-[11px] text-gray-500 uppercase font-semibold">Sammanthurai</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-[#ef4444] text-white p-8 rounded-[40px] flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
+                <div class="text-center md:text-left">
+                    <h4 class="text-xl font-bold uppercase leading-tight italic">Accurate Diagnosis for Better Health</h4>
+                    <p class="text-sm opacity-90">Schedule your test today at our nearest JMH Laboratory branch.</p>
+                </div>
+                <a href="javascript:void(0)" 
+                   onclick="document.getElementById('lab-modal').classList.add('hidden'); 
+                            setTimeout(() => { document.getElementById('booking').scrollIntoView({ behavior: 'smooth' }); }, 100);" 
+                   class="bg-white text-red-600 px-10 py-4 rounded-full font-bold uppercase text-sm hover:bg-gray-100 transition shadow-lg">
+                   Book Appointment ↗
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="mobile-services-modal" class="hidden fixed inset-0 z-[100] overflow-y-auto bg-black bg-opacity-70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-[40px] max-w-4xl w-full max-h-[90vh] overflow-y-auto relative shadow-2xl">
+        
+        <button onclick="document.getElementById('mobile-services-modal').classList.add('hidden')" class="absolute top-6 right-6 text-gray-500 hover:text-red-500 text-3xl z-50">
+            <i class="fa-solid fa-circle-xmark"></i>
+        </button>
+
+        <div class="bg-blue-900 p-10 text-white text-center">
+            <i class="fa-solid fa-house-medical text-5xl mb-4 text-blue-300"></i>
+            <h2 class="text-3xl md:text-4xl font-bold uppercase mb-2">Mobile Medical Services</h2>
+            <p class="opacity-80 italic">Bringing Quality Healthcare to Your Doorstep</p>
+        </div>
+
+        <div class="p-8 md:p-12">
+            <h3 class="text-2xl font-bold text-blue-900 mb-8 border-l-4 border-red-500 pl-4 uppercase">What We Offer</h3>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="flex items-center gap-4 p-5 bg-gray-50 rounded-2xl border border-gray-100 shadow-sm">
+                    <div class="text-blue-600"><i class="fa-solid fa-stethoscope text-2xl"></i></div>
+                    <p class="font-bold text-blue-900 text-sm uppercase">Routine Check-ups & Health Screenings</p>
+                </div>
+
+                <div class="flex items-center gap-4 p-5 bg-gray-50 rounded-2xl border border-gray-100 shadow-sm">
+                    <div class="text-blue-600"><i class="fa-solid fa-pills text-2xl"></i></div>
+                    <p class="font-bold text-blue-900 text-sm uppercase">Medication Management & Prescriptions</p>
+                </div>
+
+                <div class="flex items-center gap-4 p-5 bg-gray-50 rounded-2xl border border-gray-100 shadow-sm">
+                    <div class="text-blue-600"><i class="fa-solid fa-user-doctor text-2xl"></i></div>
+                    <p class="font-bold text-blue-900 text-sm uppercase">Specialist Consultations (By Appointment)</p>
+                </div>
+
+                <div class="flex items-center gap-4 p-5 bg-gray-50 rounded-2xl border border-gray-100 shadow-sm">
+                    <div class="text-blue-600"><i class="fa-solid fa-heart-pulse text-2xl"></i></div>
+                    <p class="font-bold text-blue-900 text-sm uppercase">Chronic Disease Monitoring</p>
+                </div>
+
+                <div class="flex items-center gap-4 p-5 bg-gray-50 rounded-2xl border border-gray-100 shadow-sm">
+                    <div class="text-blue-600"><i class="fa-solid fa-shield-halved text-2xl"></i></div>
+                    <p class="font-bold text-blue-900 text-sm uppercase">Preventive Health Services</p>
+                </div>
+
+                <div class="flex items-center gap-4 p-5 bg-gray-50 rounded-2xl border border-gray-100 shadow-sm">
+                    <div class="text-blue-600"><i class="fa-solid fa-hospital-user text-2xl"></i></div>
+                    <p class="font-bold text-blue-900 text-sm uppercase">Post-Hospitalization Follow-up Care</p>
+                </div>
+            </div>
+
+            <div class="mt-12 p-6 bg-blue-50 rounded-3xl border-2 border-dashed border-blue-200 text-center">
+                <p class="text-blue-900 font-medium italic text-sm">
+                    <i class="fa-solid fa-circle-info mr-2"></i>
+                    For more information regarding our mobile services, please contact our 24/7 help desk.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+    <script>
+        // --- SERVICES DATA & FUNCTIONS ---
+        const serviceData = {
+            lab: {
+                title: "Diagnostic Lab",
+                img: "assets/images/about-hospital.jpeg",
+                desc: "<p>எமது ஆய்வுகூடத்தில் அனைத்து சோதனைகளும் துல்லியமாக செய்யப்படுகின்றன.</p><ul><li>• Full Blood Count (FBC)</li><li>• Blood Sugar Testing</li><li>• Results within few hours</li></ul>"
+            },
+            emergency: {
+                title: "Emergency 24/7",
+                img: "assets/images/hospital-hero.jpeg",
+                desc: "<p>24 மணிநேரமும் இயங்கும் அவசர சிகிச்சை பிரிவு. தீவிர நோய்த்தொற்றுகளுக்கு உடனடி சிகிச்சை அளிக்கப்படும்.</p><ul><li>• Oxygen Support</li><li>• Trauma Care</li></ul>"
+            },
+            cardio: {
+                title: "Cardiology",
+                img: "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&q=80&w=600",
+                desc: "<p>இதய ஆரோக்கியத்தை கண்காணிக்க சிறப்பு ECG மற்றும் ஆலோசனைகள் வழங்கப்படும்.</p><ul><li>• Digital ECG</li><li>• Heart Health Counseling</li></ul>"
+            },
+            pharmacy: {
+                title: "Pharmacy",
+                img: "https://images.unsplash.com/photo-1587854692152-cbe660dbbb88?auto=format&fit=crop&q=80&w=600",
+                desc: "<p>அனைத்து மருந்துகளும் எமது மருந்தகத்தில் 24 மணிநேரமும் பெற்றுக்கொள்ளலாம்.</p>"
+            }
+        };
+
+        function showServiceDetails(type) {
+            const data = serviceData[type];
+            document.getElementById('modalTitle').innerText = data.title;
+            document.getElementById('modalImg').src = data.img;
+            document.getElementById('modalDescription').innerHTML = data.desc;
+            document.getElementById('serviceModal').style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeServiceModal(e) {
+            if (e === null || e.target.id === 'serviceModal') {
+                document.getElementById('serviceModal').style.display = 'none';
+                document.body.style.overflow = 'auto';
+            }
+        }
+
+        // --- REVIEW POPUP DATA & FUNCTIONS ---
+        const reviewData = {
+            rizwan: {
+                name: "Mohamed Rizwan",
+                title: "Satisfied Patient",
+                img: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=150",
+                desc: "Excellent facilities and very kind doctors. The cleanest hospital in the area. The diagnostic results were very accurate and delivered on time."
+            },
+            fathema: {
+                name: "Mrs. Fathema",
+                title: "Mother of 2",
+                img: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=150",
+                desc: "Great experience with the pediatrician. My kids felt very comfortable during the checkup. The staff at Jameel Memorial are very caring."
+            },
+            ahmed: {
+                name: "Mr. Ahmed",
+                title: "Lab Patient",
+                img: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=150",
+                desc: "The automated lab system is impressive. I received my reports digitally very quickly. Highly recommended for any medical tests."
+            }
+        };
+
+        function showReviewPopup(id) {
+            const data = reviewData[id];
+            document.getElementById('revModalName').innerText = data.name;
+            document.getElementById('revModalTitle').innerText = data.title;
+            document.getElementById('revModalImg').src = data.img;
+            document.getElementById('revModalDesc').innerText = `"${data.desc}"`;
+            
+            document.getElementById('reviewPopup').style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeReviewPopup(e) {
+            if (e === null || e.target.id === 'reviewPopup') {
+                document.getElementById('reviewPopup').style.display = 'none';
+                document.body.style.overflow = 'auto';
+            }
+        }
+
+        // --- WHATSAPP SEND FUNCTION ---
+        function sendWhatsApp() {
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const doctor = document.getElementById('docSelect').value;
+            const date = document.getElementById('date').value;
+            const msg = document.getElementById('message').value;
+            
+            if(!name || !phone || !date) {
+                alert("Please fill name, phone and date");
+                return;
+            }
+
+            const waNum = "94779440211"; 
+            const text = `🏥 *JAMEEL MEMORIAL APPOINTMENT*%0A%0A*Name:* ${name}%0A*Phone:* ${phone}%0A*Consulting:* ${doctor}%0A*Date:* ${date}%0A*Issue:* ${msg}`;
+            window.open(`https://wa.me/${waNum}?text=${text}`, '_blank');
+        }
+
+        
+    
+    const doctorData = {
+        "vog": [
+            "DR. H.M RAZEEN MOHAMED (MBBS, MD, MRCOG)",
+            "Dr. MSM. FAIZ (MBBS, MD)",
+            "Dr. RAJEEV R. VITHANAGE (MBBS, MD, MRCOG)",
+            "Dr. LASANTHA RANSIRI (MBBS, MD)",
+            "DR. UDARA C. DAYANANDA (MBBS, MD) - EVERYDAY"
+        ],
+        "physician": [
+            "Prof. M. UMAKANTH (MBBS, MD, MRCP, FRCP)",
+            "M. N. M. SUHAIB (MBBS, MD)",
+            "Dr. ILM. SAFEEK (MBBS, MD, MRCP)",
+            "Dr. M. N. M YUSUF (MBBS, MD, MRCP)",
+            "Dr. MM. BASITH (MBBS, MD)",
+            "Dr. AAM. ANFAS (MBBS, MD)",
+            "Dr. N. SATHYASAGARAN (MBBS, MD)",
+            "DR. AZMY HASSAN (MBBS, MD)"
+        ],
+        "paediatrician": [
+            "DR. SM. ASHHAR MOHAMED (MBBS, DCH, MD)",
+            "Dr. V. VIJAYAKANTH (MBBS, DCH, MD)",
+            "Dr. AC. LUCKSHANTH (MBBS, MD)",
+            "Dr. K. SIVAKANTHAN (MBBS, DCH, MD)"
+        ],
+        "surgeon": [
+            "Dr. A.W.M. SAMEEM (MBBS, MD, MRCS)",
+            "Dr. S. ANTON SWARNAN (MBBS, MD, MRCS)",
+            "DR. FIRNAS (MBBS, MD, MRCS)"
+        ],
+        "radiologist": [
+            "DR. HITHAYA THAJUDEEN (MBBS, MD)",
+            "DR. SANGEETHA A.S. (MBBS, MD)",
+            "Dr. G. SARULATHAN (MBBS, MD)",
+            "DR. FASOOHA (MBBS, MD)"
+        ],
+        "orthopaedic": [
+            "Dr. R. VIMALARAJAN (MBBS, MD)",
+            "Dr. P. KALAVENTHAN (MBBS, MD)",
+            "Dr. S. VARUNPRESANTH (MBBS, MD)",
+            "AHMED NIHAJ (MBBS, MD, FRCSED)"
+        ],
+        "dermatologist": ["Dr. IL. MAHIL (MBBS, DTCD, MD)"],
+        "cardiologist": [
+            "Dr. MA. NAWSHAD ALI (MBBS, MD, MRCP)",
+            "Dr. S. VINOTHAN (MBBS, MD, MRCP)"
+        ],
+        "psychiatrist_cons": [
+            "Dr. AGM. JURAIJ (MBBS, MD)",
+            "DR. UL SARAFDEEN (Senior Psychiatric Counsellor)"
+        ],
+        "urology": [
+            "Dr. MNM. NABIL (MBBS, MD, MRCS)",
+            "Dr. PRABATH PATHIRATHNA (MBBS, MS, MRCS)"
+        ],
+        "respiratory": [
+            "Dr. R. MANMATHAN (MBBS, MD, MRCP)",
+            "Dr. GP. ATHUKORALA (MBBS, MD)"
+        ],
+        "nephrologist": ["Dr. SBAM. MUJAHITH (MBBS, MD, MRCP)"],
+        "neuro_surgeon": ["Dr. S. RAGAVAN (MBBS, MD, MRCS)"],
+        "eye": ["Dr. SIDESH HENDAVITHARANA (MBBS, MS, MRCS)"],
+        "ent": ["Dr. VAKEESWARAN (MBBS, MD)"],
+        "neurologist": ["DR. AHMED AATHIF (MBBS, MD)"],
+        "gastro": ["DR. V. VIGITHARAN (MBBS, MD)"],
+        "diabetes": ["DR. MMM AJMIL (MBBS, DEM)"],
+        "opd": [
+            "DR. MHK. ZANUZ (OPD & Circumcision)",
+            "DR. MJZM JAMALDEEN (OPD & ETU)"
+        ]
+    };
+
+    function updateDoctors() {
+        const specSelect = document.getElementById("specialization");
+        const docSelect = document.getElementById("doctor");
+        const selectedSpec = specSelect.value;
+
+        // Reset Doctor list
+        docSelect.innerHTML = '<option value="">-- Select Doctor --</option>';
+
+        if (doctorData[selectedSpec]) {
+            doctorData[selectedSpec].forEach(docName => {
+                const option = document.createElement("option");
+                option.text = docName;
+                option.value = docName;
+                docSelect.add(option);
+            });
+        }
+    }
+    
+    
+    const scriptURL = 'https://script.google.com/macros/s/AKfycbxnpAMFK6nVNahVtWM7OTFWbIUGsN9QFvatyKvrpocNAi0klJbkix1twzTgdpaVOpQG/exec';
+    const hospitalWhatsApp = "94779440211"; 
+
+    const bookingForm = document.getElementById('appointmentForm') || document.querySelector('form'); 
+    
+    if(bookingForm) {
+        bookingForm.addEventListener('submit', e => {
+            e.preventDefault();
+            
+            const submitBtn = e.target.querySelector('button[type="submit"]');
+            const originalText = submitBtn.innerHTML;
+            submitBtn.innerHTML = "Processing...";
+            submitBtn.disabled = true;
+
+            // FormData-vai edukkugirom
+            const formData = new FormData(bookingForm);
+            
+            // 1. Mudhalil Sheet-ukku anuppugirom (Back-end-il nadakkum)
+            fetch(scriptURL, { method: 'POST', body: formData })
+            .then(response => console.log('Success!', response))
+            .catch(error => console.error('Error!', error.message));
+
+            // 2. Udanae WhatsApp-ai thirakkugirom (User-ukku waiting nēram kuraivunaal)
+            // Name matrum Doctor details-ai edukkugirom
+            const pName = formData.get('patientName') || "New Patient";
+            const pDoc = formData.get('doctor') || "General";
+            
+            const waMsg = `*JAMEEL HOSPITAL*%0A*New Appointment*%0A------------------%0A*Name:* ${pName}%0A*Doctor:* ${pDoc}%0A*Please check the booking.*`;
+            
+            setTimeout(() => {
+                window.open(`https://wa.me/${hospitalWhatsApp}?text=${waMsg}`, '_blank');
+                bookingForm.reset();
+                submitBtn.innerHTML = originalText;
+                submitBtn.disabled = false;
+            }, 500); // 0.5 sec gap-il WhatsApp open aagum
+        });
+    }
+
+    // --- LOGIC 2: Separate WhatsApp Icon Click ---
+    function openWhatsAppWithSave() {
+        let name = prompt("Ungal Peyar Enna? (Please enter your Name):");
+        let phone = prompt("Ungal Phone Number? (Please enter your Phone Number):");
+
+        if (name && phone) {
+            let formData = new FormData();
+            formData.append('patientName', name);
+            formData.append('phoneNum', phone);
+            formData.append('specialization', "Direct WhatsApp Inquiry");
+
+            // Sheet-il save seiya anuppugirom
+            fetch(scriptURL, { method: 'POST', body: formData });
+
+            // Udanae WhatsApp open seigirom
+            const waInquiry = `Hi, I am ${name}. My phone is ${phone}. I need an appointment.`;
+            window.open(`https://wa.me/${hospitalWhatsApp}?text=${encodeURIComponent(waInquiry)}`, '_blank');
+        }
+    }
+</script>
+
+</div>
+</section>
+</body>
+</html>
